@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Tag Manager (GTM-MB9B8Q7T). Consent Mode v2: everything is denied by default, and the
+       container only loads after the visitor accepts analytics cookies in the banner (script.js). -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('js', new Date());
+    window.leadletLoadGtm = function () {
+      if (window.leadletGtmLoaded) return;
+      window.leadletGtmLoaded = true;
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MB9B8Q7T';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('leadlet:consent') === 'granted') window.leadletLoadGtm(); } catch (e) {}
+  </script>
+  <title>Leadlet - One-click lead capture Chrome extension</title>
+  <meta name="description" content="Leadlet is a Chrome extension that captures a business&#x27;s name, phones, emails and social profiles from its website in one click. No account. No tracking.">
+  <link rel="canonical" href="https://leadlet.intalix.in/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Sudip Santra">
+  <meta name="application-name" content="Leadlet">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Leadlet">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://leadlet.intalix.in/">
+  <meta property="og:title" content="Leadlet - Your leads, one click away">
+  <meta property="og:description" content="One click on a business website captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
+  <meta property="og:image" content="https://leadlet.intalix.in/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Leadlet: your leads, one click away. The Leadlet popup capturing a business website&#x27;s contact details.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leadlet - Your leads, one click away">
+  <meta name="twitter:description" content="One click on a business website captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
+  <meta name="twitter:image" content="https://leadlet.intalix.in/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Leadlet: your leads, one click away. The Leadlet popup capturing a business website&#x27;s contact details.">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/icon-128.png">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="preload" href="assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://leadlet.intalix.in/#website",
+      "url": "https://leadlet.intalix.in/",
+      "name": "Leadlet",
+      "description": "Leadlet is a Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://leadlet.intalix.in/#author"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://leadlet.intalix.in/#author",
+      "name": "Sudip Santra",
+      "url": "https://github.com/Sudip-Santra"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://leadlet.intalix.in/#webpage",
+      "url": "https://leadlet.intalix.in/",
+      "name": "Leadlet - One-click lead capture Chrome extension",
+      "description": "Leadlet is a Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "isPartOf": {
+        "@id": "https://leadlet.intalix.in/#website"
+      },
+      "about": {
+        "@id": "https://leadlet.intalix.in/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://leadlet.intalix.in/assets/img/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "dateModified": "2026-12-08",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://leadlet.intalix.in/#app",
+      "name": "Leadlet",
+      "url": "https://leadlet.intalix.in/",
+      "description": "A local-first Chrome extension that captures a business's public contact details (name, phone numbers, email addresses, social media profiles and industry) from its website in one click, and keeps the lead list in your browser.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Lead capture",
+      "operatingSystem": "Windows, macOS, Linux, ChromeOS",
+      "browserRequirements": "Requires Google Chrome",
+      "featureList": [
+        "One-click capture of business name, phone numbers, emails and social profiles",
+        "Editable preview before saving",
+        "Optional scan of up to three contact and about pages on the same site",
+        "Recognises Instagram, Facebook, LinkedIn, X, YouTube, WhatsApp, Pinterest and TikTok profiles",
+        "Dashboard with search, status and industry filters",
+        "CSV export and JSON backup and restore",
+        "Stores data only in the browser; no account, servers, analytics or tracking"
+      ],
+      "screenshot": [
+        "https://leadlet.intalix.in/assets/img/screenshot-1-capture.png",
+        "https://leadlet.intalix.in/assets/img/screenshot-2-dashboard.png",
+        "https://leadlet.intalix.in/assets/img/screenshot-4-settings.png"
+      ],
+      "image": "https://leadlet.intalix.in/assets/img/og-image.png",
+      "author": {
+        "@id": "https://leadlet.intalix.in/#author"
+      },
+      "sameAs": [
+        "https://github.com/Sudip-Santra/leadlet"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://leadlet.intalix.in/#faq",
+      "url": "https://leadlet.intalix.in/#faq",
+      "isPartOf": {
+        "@id": "https://leadlet.intalix.in/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Leadlet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What details does Leadlet capture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which social networks does it recognise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are my leads stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In your browser's own database (IndexedDB) on your computer. There's no Leadlet server, so nobody else can see them. Use the JSON backup to move them to another computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account or an API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Install it and click it. There's nothing to sign up for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a detail isn't on the website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The field stays empty. Leadlet never guesses phone numbers, profiles or industries. When it isn't sure about an industry, it leaves that blank too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on every page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it handle international phone numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Numbers are converted to the international format only when the country is clear from the page, for example from a + prefix or the page's language. Otherwise they're kept exactly as written."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a scraper for bulk lead lists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export my leads to Excel or a CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What permissions does Leadlet need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only two: activeTab, so it can read the tab you clicked it on, and scripting, so it can run its scanner there. It can't see your other tabs or your browsing history."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 256 256"><g fill="currentColor"><rect x="88" y="67" width="110" height="34" rx="17" opacity=".45"/><rect x="57" y="111" width="140" height="34" rx="17"/><rect x="71" y="155" width="96" height="34" rx="17" opacity=".72"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 12h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></symbol>
+    <symbol id="i-at" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></g></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></g></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <!-- principle icons (Lucide, ISC licence) -->
+    <symbol id="p-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5M22 8l-5 5"/></g></symbol>
+    <symbol id="p-laptop" viewBox="0 0 24 24"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="p-click" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 9 5 12 1.8-5.2L21 14Z"/><path d="M7.2 2.2 8 5.1M5.1 8l-2.9-.8M14 4.1 12 6M6 12l-1.9 2"/></g></symbol>
+    <symbol id="p-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></g></symbol>
+    <symbol id="p-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="p-ban" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 9.354a4 4 0 1 0 0 5.292"/><circle cx="12" cy="12" r="10"/></symbol>
+    <!-- GitHub icon: Bootstrap Icons (MIT), https://icons.getbootstrap.com/icons/github/ -->
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></symbol>
+  </svg>
+
+  <!-- Nav -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Leadlet home">
+        <span class="tile"><svg><use href="#mark"/></svg></span>
+        <span class="wordmark">Leadlet</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="/privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-gh" href="https://github.com/Sudip-Santra/leadlet" target="_blank" rel="noopener noreferrer" aria-label="Leadlet on GitHub (opens in a new tab)"><svg class="gh"><use href="#i-github"/></svg><span class="gh-label">GitHub</span></a>
+        <a class="btn btn-dark js-store" href="#install">Add to Chrome <span class="arrow-sq"><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-wrap">
+        <div class="hero-copy">
+        <p class="hero-eyebrow mono reveal"><span class="dot"></span>Chrome extension · Local-first</p>
+        <h1 class="serif reveal">Your leads,<br>one click away.</h1>
+        <p class="hero-sub reveal">Click Leadlet on any business website and it captures the name, phone numbers, emails and social profiles in one pass. Check them, save them, follow up.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-dark btn-lg js-store" href="#install">Add to Chrome <span class="arrow-sq"><svg><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn-blue btn-lg" href="#product">See how it works <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+        </div>
+
+        <div class="hero-vis reveal" id="capture-demo">
+          <div class="demo" id="demo" data-nosnippet role="img" aria-label="Animated demo: one click on a business website and Leadlet captures every contact detail at once">
+                <div class="stage" id="stage">
+                  <div class="browser">
+                    <div class="b-bar">
+                      <span class="dots"><i></i><i></i><i></i></span>
+                      <span class="url"><svg class="ic"><use href="#i-globe"/></svg>sudip-studio.example</span>
+                      <span class="ext" id="demoExt"><svg><use href="#mark"/></svg></span>
+                    </div>
+                    <div class="site" id="site">
+                      <div class="beam"></div>
+                      <div class="s-nav"><b>Sudip <em>Studio</em></b><span>Work</span><span>Studio</span><span>Journal</span><span>Contact</span></div>
+                      <div class="s-hero">
+                        <div>
+                          <p class="s-kick">Interior design studio · London</p>
+                          <p class="s-title">Interiors that feel calm, warm and completely yours.</p>
+                          <span class="s-btn">Book a consultation</span>
+                        </div>
+                        <div class="s-art"><i></i><i></i></div>
+                      </div>
+                      <div class="s-foot">
+                        <div><small>Call</small><span class="hl">020 7946 0123</span><span class="hl">020 7946 0456</span></div>
+                        <div><small>Write</small><span class="hl">hello@sudip-studio.example</span></div>
+                        <div><small>Follow</small><span class="hl">Instagram</span><span class="hl">Pinterest</span><span class="hl">LinkedIn</span></div>
+                      </div>
+                    </div>
+
+                    <div class="popup" id="popup">
+                      <div class="p-head"><span class="tile sm"><svg><use href="#mark"/></svg></span><b>Leadlet</b><span class="p-dash">Dashboard</span></div>
+                      <div class="p-site">
+                        <svg class="ic"><use href="#i-globe"/></svg>
+                        <span class="p-host">sudip-studio.example</span>
+                        <span class="p-status" id="pStatus"><span class="spin"></span><span class="txt">Scanning</span></span>
+                      </div>
+                      <div class="p-body">
+                        <div class="p-field"><label>Business name <span class="conf">High</span></label>
+                          <div class="in"><span class="v">Sudip Studio</span></div></div>
+                        <div class="p-field"><label>Phone <span class="conf">High</span></label>
+                          <div class="in"><span class="v">+44 20 7946 0123</span></div>
+                          <div class="in"><span class="v">+44 20 7946 0456</span></div></div>
+                        <div class="p-field"><label>Email <span class="conf">High</span></label>
+                          <div class="in"><span class="v">hello@sudip-studio.example</span></div></div>
+                        <div class="p-field"><label>Social links <span class="conf">High</span></label>
+                          <div class="in"><span class="v">https://www.instagram.com/sudipstudio</span><span class="plat">Instagram</span></div>
+                          <div class="in"><span class="v">https://www.pinterest.com/sudipstudio</span><span class="plat">Pinterest</span></div>
+                          <div class="in"><span class="v">https://www.linkedin.com/company/sudip-studio</span><span class="plat">LinkedIn</span></div></div>
+                        <div class="p-field"><label>Industry</label>
+                          <div class="in"><span class="v">Interior Design</span></div></div>
+                      </div>
+                      <div class="p-foot"><span class="p-deep"><svg class="ic"><use href="#i-scan"/></svg>Scan contact pages</span><span class="p-save" id="pSave">+ Add to Leads</span></div>
+                      <!-- Saved view: mirrors the extension's ExistingLead screen -->
+                      <div class="p-site s-saved">
+                        <svg class="ic"><use href="#i-globe"/></svg>
+                        <span class="p-host">sudip-studio.example</span>
+                        <span class="p-status done"><svg class="ic"><use href="#i-check"/></svg>Saved</span>
+                      </div>
+                      <div class="sv-body s-saved">
+                        <div class="sv-banner">
+                          <span class="sv-ic"><svg><use href="#i-circle-check"/></svg></span>
+                          <div><b>Saved to Leads</b><small>Set a status here, or open the lead to edit it.</small></div>
+                        </div>
+                        <div class="sv-card">
+                          <div class="sv-top">
+                            <div><b>Sudip Studio</b><small>sudip-studio.example</small></div>
+                            <span class="sv-select"><i></i>New<svg><use href="#i-chev"/></svg></span>
+                          </div>
+                          <dl>
+                            <div><dt><svg><use href="#i-phone"/></svg>Phone</dt><dd>+44 20 7946 0123 <em>+1 more</em></dd></div>
+                            <div><dt><svg><use href="#i-mail"/></svg>Email</dt><dd>hello@sudip-studio.example</dd></div>
+                            <div><dt><svg><use href="#i-at"/></svg>Socials</dt><dd class="sv-badges"><span>Instagram</span><span>LinkedIn</span><span>Pinterest</span></dd></div>
+                            <div><dt><svg><use href="#i-tag"/></svg>Industry</dt><dd>Interior Design</dd></div>
+                          </dl>
+                        </div>
+                      </div>
+                      <div class="p-foot s-saved"><span></span><span class="p-save" id="pView">View lead <svg><use href="#i-up-right"/></svg></span></div>
+                    </div>
+
+                    <div class="cursor" id="cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#0f172a" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+                  </div>
+                </div>
+              </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product: stacked cards -->
+    <section class="product" id="product">
+      <div class="wrap">
+        <h2 class="serif section-title reveal">From website to pipeline</h2>
+
+        <div class="stack">
+          <!-- 1. Capture (live demo) -->
+          <article class="scard" id="capture" style="--n:0">
+            <div class="scard-copy">
+              <p class="mono kicker">01 · Capture</p>
+              <h3 class="serif">One click captures everything</h3>
+              <p>Name, every phone number, every email and each social profile, found in a single pass and dropped into an editable form. Anything that isn't on the site stays empty.</p>
+              <a class="btn btn-blue js-store" href="#install">Add to Chrome <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="scard-vis fit">
+              <div class="demo-frame" id="captureStill"></div>
+            </div>
+          </article>
+
+          <!-- 2. Dashboard -->
+          <article class="scard" id="dashboard" style="--n:1">
+            <div class="scard-copy">
+              <p class="mono kicker">02 · Dashboard</p>
+              <h3 class="serif">Every lead in one place</h3>
+              <p>A fast, tidy table of everyone you've saved. Search by name, website, phone or email, filter by status or industry, and move each lead from New to Converted.</p>
+              <a class="btn btn-blue" href="#faq">Read the FAQ <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="scard-vis bleed">
+              <img src="assets/img/screenshot-2-dashboard.png" width="1280" height="800" loading="lazy" decoding="async" alt="The Leadlet dashboard: a table of saved leads with phone, email, social profiles, industry, status and date added">
+            </div>
+          </article>
+
+          <!-- 3. Export -->
+          <article class="scard" id="export" style="--n:2">
+            <div class="scard-copy">
+              <p class="mono kicker">03 · Export &amp; backup</p>
+              <h3 class="serif">Take your list anywhere</h3>
+              <p>Export to CSV for your spreadsheet or CRM. Back up everything to a JSON file and restore it on another computer, all from Settings.</p>
+              <a class="btn btn-blue" href="#privacy">Where is my data? <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="scard-vis bleed">
+              <img src="assets/img/screenshot-4-settings.png" width="1280" height="800" alt="Settings with storage, export, backup, restore and clear all" loading="lazy" decoding="async">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="principles" id="privacy">
+      <div class="wrap principles-inner">
+        <div class="principles-copy reveal">
+          <p class="mono kicker">Our principles</p>
+          <h2 class="serif">Private by design,<br>not by setting</h2>
+          <p>There's no Leadlet server, so your leads can't be sent anywhere. Everything is stored in your browser's own database, and Leadlet only reads a page when you click it, on the site you're looking at.</p>
+          <a class="btn btn-blue" href="/privacy">Read the privacy policy <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="tiles">
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-user"/></svg></span><p>No account, sign-up or API key. Install it and click.</p></li>
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-laptop"/></svg></span><p>Leads are stored only in your browser, on your computer</p></li>
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-click"/></svg></span><p>Nothing is scanned until you click the Leadlet button</p></li>
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-eye"/></svg></span><p>No analytics or tracking in the extension, and no browsing history kept</p></li>
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-shield"/></svg></span><p>Just two permissions: activeTab and scripting</p></li>
+          <li class="reveal"><span class="t-ic"><svg><use href="#p-ban"/></svg></span><p>Never guesses. Missing details stay empty.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-sec" id="faq">
+      <div class="wrap faq-inner">
+        <div class="reveal">
+          <p class="mono kicker">FAQ</p>
+          <h2 class="serif">Questions,<br>answered</h2>
+        </div>
+        <div class="faq">
+          <details open><summary>What is Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser.</p></details>
+          <details><summary>What details does Leadlet capture?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself.</p></details>
+          <details><summary>Which social networks does it recognise?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links.</p></details>
+          <details><summary>Where are my leads stored?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>In your browser's own database (IndexedDB) on your computer. There's no Leadlet server, so nobody else can see them. Use the JSON backup to move them to another computer.</p></details>
+          <details><summary>Do I need an account or an API key?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>No. Install it and click it. There's nothing to sign up for.</p></details>
+          <details><summary>What if a detail isn't on the website?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>The field stays empty. Leadlet never guesses phone numbers, profiles or industries. When it isn't sure about an industry, it leaves that blank too.</p></details>
+          <details><summary>Does it work on every page?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.</p></details>
+          <details><summary>How does it handle international phone numbers?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Numbers are converted to the international format only when the country is clear from the page, for example from a + prefix or the page's language. Otherwise they're kept exactly as written.</p></details>
+          <details><summary>Is this a scraper for bulk lead lists?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public.</p></details>
+          <details><summary>Can I export my leads to Excel or a CRM?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later.</p></details>
+          <details><summary>What permissions does Leadlet need?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Only two: activeTab, so it can read the tab you clicked it on, and scripting, so it can run its scanner there. It can't see your other tabs or your browsing history.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA card -->
+    <section class="cta" id="install">
+      <div class="wrap">
+        <div class="cta-card reveal">
+          <span class="cross-v" aria-hidden="true"></span>
+          <span class="cross-h" aria-hidden="true"></span>
+          <span class="cross-star" aria-hidden="true"><svg><use href="#mark"/></svg></span>
+          <div class="cta-copy">
+            <h2 class="serif">Every business website.<br>One click to a lead.</h2>
+            <p>Add Leadlet to Chrome and save your first lead in under a minute.</p>
+            <div class="hero-cta left">
+              <a class="btn btn-white btn-lg js-store" href="#install">Add to Chrome <svg class="ico"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-dark btn-lg" href="#capture">Watch a capture <span class="arrow-sq"><svg><use href="#i-arrow"/></svg></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark band -->
+    <section class="band">
+      <div class="band-grid">
+        <a class="band-col" href="#product"><h3 class="serif">Explore Leadlet</h3><p>Capture, review, dashboard and export, start to finish.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="band-col" href="/privacy"><h3 class="serif">Privacy</h3><p>Exactly what Leadlet reads, stores and never touches.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="band-col js-store" href="#install"><h3 class="serif">Get started</h3><p>Add it to Chrome. No account needed.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="f-brand">
+        <a class="brand big" href="#top" aria-label="Leadlet home"><span class="tile"><svg><use href="#mark"/></svg></span><span class="wordmark">Leadlet</span></a>
+        <nav class="f-links" aria-label="Footer">
+          <a href="#capture">Capture</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#export">Export &amp; backup</a>
+          <a href="/privacy">Privacy</a>
+          <button class="f-cookie js-cookie-settings" type="button">Cookie settings</button>
+        </nav>
+      </div>
+      <div class="f-bottom">
+        <span class="f-copy"><svg aria-hidden="true"><use href="#i-copy"/></svg><span class="sr-only">Copyright</span><span><span id="year">2026</span> Leadlet. All rights reserved.</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Leadlet
+
+> Leadlet is a local-first Chrome extension for collecting business leads. Click it on a company's website and it captures the business's public contact details (name, phone numbers, email addresses, social media profiles and a suggested industry) in one pass, lets you check and edit them, and saves the lead to a list stored only in your browser. There is no account, no server, no analytics and no tracking.
+
+Leadlet is not yet listed on the Chrome Web Store; it is coming soon. The source code is public on GitHub.
+
+## Key facts
+
+- Type: Chrome extension (Manifest V3), works in Google Chrome on Windows, macOS, Linux and ChromeOS.
+- Captures: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It does not capture postal addresses.
+- Social networks recognised: Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored.
+- Never guesses: if a detail isn't on the website, the field stays empty. Phone numbers are converted to international format only when the country is clear from the page.
+- Deeper scan: optionally reads up to three more pages (such as Contact or About) on the same website, without sending cookies.
+- Storage: everything is saved in the browser's own database (IndexedDB) on the user's computer. Nothing is sent to the developer or any third party.
+- Scanning only happens when the user clicks the Leadlet button. Nothing runs in the background.
+- Permissions: only activeTab and scripting.
+- Dashboard: saved leads in one table with search, status (New, Contacted, Interested, Follow-up, Converted, Not Interested) and industry filters.
+- Export: CSV (opens in Excel and Google Sheets, imports into most CRMs) and a JSON backup that can be restored.
+- Not a bulk scraper: it saves one business at a time, the one whose website you are looking at.
+
+## Pages
+
+- [Home](https://leadlet.intalix.in/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
+- [Privacy policy](https://leadlet.intalix.in/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
+- [Source code on GitHub](https://github.com/Sudip-Santra/leadlet)
+
+## Contact
+
+- Email: intalix2025@gmail.com
