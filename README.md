@@ -106,7 +106,7 @@ robots.txt  sitemap.xml  llms.txt
 | Screenshots | Re-render them in the extension repo (`pnpm store:screenshots`) and copy them into `assets/img/` |
 | A new page | A folder with an `index.html` (copy `privacy/`), a rewrite rule in `.htaccess`, an entry in `sitemap.xml` and a link in `llms.txt` |
 
-Browsers cache `styles.css` and `script.js` for a day (`.htaccess`). Hard-refresh (Ctrl+F5) to see a change straight away.
+The site is behind Hostinger's CDN (Cloudflare), which caches `styles.css` and `script.js`. Every page links them with a version, e.g. `/styles.css?v=20261208`. **After changing either file, bump that number in all three pages** (`index.html`, `privacy/index.html`, `404.html`; today's date works), or visitors keep getting the old file.
 
 ## SEO and AEO
 
