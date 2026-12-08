@@ -1,0 +1,145 @@
+<p align="center">
+  <img src="assets/img/favicon.svg" width="72" height="72" alt="Leadlet logo">
+</p>
+
+<h1 align="center">Leadlet</h1>
+
+<p align="center">
+  <strong>Your leads, one click away.</strong><br>
+  A Chrome extension that captures a business's name, phone numbers, emails and social profiles from its website in one click.<br>
+  Local-first: no account, no server, no tracking.
+</p>
+
+<p align="center">
+  <a href="https://leadlet.intalix.in"><strong>leadlet.intalix.in</strong></a> ·
+  <a href="https://github.com/Sudip-Santra/leadlet"><strong>Extension code</strong></a> ·
+  <a href="#previews"><strong>Previews</strong></a> ·
+  <a href="#whats-in-this-repository"><strong>Website code</strong></a>
+</p>
+
+<p align="center">
+  <img alt="Chrome extension, Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest%20V3-2563eb">
+  <img alt="Chrome Web Store: coming soon" src="https://img.shields.io/badge/Web%20Store-coming%20soon-64748b">
+  <img alt="Local-first" src="https://img.shields.io/badge/data-local--first-1e40af">
+  <img alt="Static site" src="https://img.shields.io/badge/site-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-1e3a8a">
+  <img alt="No build step" src="https://img.shields.io/badge/build-none-334155">
+</p>
+
+<p align="center">
+  <img src="assets/img/og-image.png" alt="Leadlet - Your leads, one click away" width="100%">
+</p>
+
+This repository is the **website of Leadlet**, served at **[leadlet.intalix.in](https://leadlet.intalix.in)**: the home page, the privacy policy and the 404 page. It is plain HTML, CSS and vanilla JavaScript, with no framework, no dependencies and no build step.
+
+The extension itself is in **[Sudip-Santra/leadlet](https://github.com/Sudip-Santra/leadlet)**.
+
+---
+
+## What Leadlet does
+
+Open a business's website, click Leadlet, check the details, save. **The lead is in your list in seconds.**
+
+| | |
+|---|---|
+| ⚡ **One click captures everything** | Business name, every phone number, every email and each social profile, found in a single pass and dropped into an editable form. |
+| 🔎 **A deeper scan when you want it** | **Scan contact pages** reads up to three more pages on the same site (Contact, About) for details the home page doesn't show. |
+| 🚫 **Never guesses** | If a detail isn't on the site, the field stays empty. Phone numbers become international only when the country is clear. |
+| 🔗 **Real social profiles** | Instagram, Facebook, LinkedIn, X, YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored. |
+| 🗂️ **Every lead in one place** | A dashboard with search, status and industry filters, and a status on every lead from New to Converted. |
+| 🔒 **Your data stays with you** | Leads live in your browser's own database. No account, no server, no analytics. Just two permissions. |
+
+---
+
+## Previews
+
+> The business below, Sudip Studio, is made up. Its website is `.example` and its phone numbers are from a range reserved for fiction.
+
+### Capture
+Click Leadlet on a business website. Everything it found appears in a form you can edit.
+
+<img src="assets/img/screenshot-1-capture.png" alt="The Leadlet popup open on a business website, showing the name, phones, emails and social profiles it found" width="100%">
+
+### Dashboard
+Every saved lead in one table: search, filter by status or industry, and change a status right in the row.
+
+<img src="assets/img/screenshot-2-dashboard.png" alt="The Leadlet dashboard: a table of saved leads with phone, email, social profiles, industry, status and date added" width="100%">
+
+<details>
+<summary><strong>More previews</strong>: editing in dark mode, export and backup</summary>
+
+<br>
+
+| | |
+|---|---|
+| <img src="assets/img/screenshot-3-edit-dark.png" alt="Editing a lead in a side panel, in dark mode"><br><sub>Edit a lead, in dark mode</sub> | <img src="assets/img/screenshot-4-settings.png" alt="Settings with CSV export, JSON backup and restore"><br><sub>CSV export, JSON backup and restore</sub> |
+
+</details>
+
+---
+
+## What's in this repository
+
+```
+index.html              Home: hero with a live capture demo, product, principles, FAQ, call to action
+privacy/index.html      Privacy policy (served at /privacy)
+404.html                "Nothing to capture here" page, not indexed
+styles.css              All styles (hand-written, no framework)
+script.js               Demo animation, scroll reveals, FAQ animation, "Coming soon" dialog, footer year
+assets/fonts/           Self-hosted fonts: Instrument Serif, Inter, JetBrains Mono (woff2)
+assets/img/             Logo, icon, share image (og-image.png), extension screenshots
+.htaccess               HTTPS, clean URLs (/privacy), redirects, 404 page, compression, caching
+robots.txt  sitemap.xml  llms.txt
+```
+
+- Every page is a folder with an `index.html`, served without the slash or the file name: `/privacy`. Typing `/privacy/`, `/privacy/index.html` or `/index.html` redirects to the clean address.
+- The design follows the extension: slate neutrals, the accent `#2563eb`, **2px corners everywhere**, slim buttons, no shadows.
+- The hero demo is pure HTML and CSS on a fixed 760×500 stage, scaled to fit by `script.js`. The Capture card below it is a still copy of the same demo, so the two always match.
+
+## Making changes
+
+| To change | Edit |
+|---|---|
+| Where **Add to Chrome** goes | `STORE_URL` at the top of `script.js`. Empty (today) shows a "Coming soon" dialog; set it to the store listing once it's live and every button links there |
+| The GitHub link | `SOURCE_URL` in `script.js`, and the GitHub button in each page's top bar |
+| Text, sections, FAQ | `index.html`. If you change an FAQ question or answer, change it in the JSON-LD `FAQPage` in the `<head>` too, word for word |
+| The privacy policy | `privacy/index.html` (keep it in step with `docs/privacy-policy.md` in the extension repo), then its "Last updated" date and `dateModified` |
+| Screenshots | Re-render them in the extension repo (`pnpm store:screenshots`) and copy them into `assets/img/` |
+| A new page | A folder with an `index.html` (copy `privacy/`), a rewrite rule in `.htaccess`, an entry in `sitemap.xml` and a link in `llms.txt` |
+
+Browsers cache `styles.css` and `script.js` for a day (`.htaccess`). Hard-refresh (Ctrl+F5) to see a change straight away.
+
+## SEO and AEO
+
+| | |
+|---|---|
+| **Head tags** | Unique title and description per page, canonical URL, `robots` meta, Open Graph and Twitter cards with `assets/img/og-image.png` (1200×630) |
+| **Structured data** | JSON-LD `@graph` on the home page: WebSite, WebPage, Person (author), SoftwareApplication (features, screenshots), FAQPage (mirrors the visible FAQ). WebPage and BreadcrumbList on `/privacy`. No price, ratings or reviews until the store listing is live |
+| **Sitemap** | `sitemap.xml`: clean URLs with `lastmod`, plus image entries for the share image and screenshots |
+| **Robots** | `robots.txt` welcomes search engines and AI search and answer engines (ChatGPT, Claude, Perplexity, Gemini, Apple and others) |
+| **AI assistants** | `llms.txt`: a plain-text fact sheet about Leadlet with links |
+| **Headings** | One `h1` per page and an ordered outline. The demo's fake website is kept out of the outline and out of search snippets (`data-nosnippet`) |
+| **404** | `404.html` is `noindex` and links back to the home page |
+
+## Run it locally
+
+```bash
+python -m http.server 8140
+```
+
+Then open http://localhost:8140. Clean URLs need Apache's `.htaccess`, so locally open `/privacy/` with the slash.
+
+## Deploy (Hostinger)
+
+1. Upload everything in this folder to `public_html` (keep `.htaccess`).
+2. Make sure Hostinger's free SSL is active: the site redirects to `https://`.
+3. Check `https://leadlet.intalix.in/privacy`, `/robots.txt`, `/sitemap.xml` and a made-up address (should show the 404 page).
+4. Add the site in Google Search Console and Bing Webmaster Tools and submit `https://leadlet.intalix.in/sitemap.xml`. Submit it again after big changes.
+
+`.htaccess` works on Apache and LiteSpeed hosting (Hostinger). Netlify, Vercel or Cloudflare Pages ignore it and need their own redirect rules for `/privacy` and the 404 page.
+
+---
+
+<p align="center">
+  <img src="assets/img/favicon.svg" width="28" height="28" alt=""><br>
+  <sub><strong>Leadlet</strong> · Your leads, one click away · <a href="https://leadlet.intalix.in">leadlet.intalix.in</a></sub>
+</p>
