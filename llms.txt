@@ -21,8 +21,8 @@ Leadlet is free and available on the Chrome Web Store: https://chromewebstore.go
 
 ## Pages
 
-- [Home](https://leadlet.intalix.in/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
-- [Privacy policy](https://leadlet.intalix.in/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
+- [Home](https://leadlet.cloud/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
+- [Privacy policy](https://leadlet.cloud/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
 - [Add to Chrome (Chrome Web Store)](https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap)
 - [Source code on GitHub](https://github.com/Sudip-Santra/leadlet)
 

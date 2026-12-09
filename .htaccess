@@ -5,6 +5,11 @@ Options -MultiViews -Indexes
 DirectorySlash Off
 RewriteEngine On
 
+# One canonical address: https://leadlet.cloud. The www host and the old domain
+# (leadlet.intalix.in) redirect here permanently, keeping the path.
+RewriteCond %{HTTP_HOST} ^(www\.leadlet\.cloud|leadlet\.intalix\.in)$ [NC]
+RewriteRule ^ https://leadlet.cloud%{REQUEST_URI} [L,R=301]
+
 # Always HTTPS.
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

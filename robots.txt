@@ -1,4 +1,4 @@
-# Leadlet - https://leadlet.intalix.in
+# Leadlet - https://leadlet.cloud
 # Every page is public. Search engines and AI assistants are welcome to read and cite it.
 
 User-agent: *
@@ -38,4 +38,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://leadlet.intalix.in/sitemap.xml
+Sitemap: https://leadlet.cloud/sitemap.xml

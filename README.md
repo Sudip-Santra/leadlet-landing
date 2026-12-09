@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://leadlet.intalix.in"><strong>leadlet.intalix.in</strong></a> ·
+  <a href="https://leadlet.cloud"><strong>leadlet.cloud</strong></a> ·
   <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"><strong>Add to Chrome</strong></a> ·
   <a href="https://github.com/Sudip-Santra/leadlet"><strong>Extension code</strong></a> ·
   <a href="#previews"><strong>Previews</strong></a> ·
@@ -30,7 +30,7 @@
   <img src="assets/img/og-image.png" alt="Leadlet - Your leads, one click away" width="100%">
 </p>
 
-This repository is the **website of Leadlet**, served at **[leadlet.intalix.in](https://leadlet.intalix.in)**: the home page, the privacy policy and the 404 page. It is plain HTML, CSS and vanilla JavaScript, with no framework, no dependencies and no build step.
+This repository is the **website of Leadlet**, served at **[leadlet.cloud](https://leadlet.cloud)**: the home page, the privacy policy and the 404 page. It is plain HTML, CSS and vanilla JavaScript, with no framework, no dependencies and no build step.
 
 The extension itself is in **[Sudip-Santra/leadlet](https://github.com/Sudip-Santra/leadlet)**.
 
@@ -129,12 +129,16 @@ python -m http.server 8140
 
 Then open http://localhost:8140. Clean URLs need Apache's `.htaccess`, so locally open `/privacy/` with the slash.
 
+## Domain
+
+The site lives at **https://leadlet.cloud** (it moved from `leadlet.intalix.in` on 2026-12-09). Every canonical URL, the sitemap, `robots.txt`, `llms.txt` and the structured data use `leadlet.cloud`. `.htaccess` sends `www.leadlet.cloud` and `leadlet.intalix.in` to the same path on `https://leadlet.cloud` with a permanent (301) redirect, as long as those hosts still point at this site.
+
 ## Deploy (Hostinger)
 
 1. Upload everything in this folder to `public_html` (keep `.htaccess`).
 2. Make sure Hostinger's free SSL is active: the site redirects to `https://`.
-3. Check `https://leadlet.intalix.in/privacy`, `/robots.txt`, `/sitemap.xml` and a made-up address (should show the 404 page).
-4. Add the site in Google Search Console and Bing Webmaster Tools and submit `https://leadlet.intalix.in/sitemap.xml`. Submit it again after big changes.
+3. Check `https://leadlet.cloud/privacy`, `/robots.txt`, `/sitemap.xml` and a made-up address (should show the 404 page).
+4. Add the site in Google Search Console and Bing Webmaster Tools and submit `https://leadlet.cloud/sitemap.xml`. Submit it again after big changes.
 
 `.htaccess` works on Apache and LiteSpeed hosting (Hostinger). Netlify, Vercel or Cloudflare Pages ignore it and need their own redirect rules for `/privacy` and the 404 page.
 
@@ -142,5 +146,5 @@ Then open http://localhost:8140. Clean URLs need Apache's `.htaccess`, so locall
 
 <p align="center">
   <img src="assets/img/favicon.svg" width="28" height="28" alt=""><br>
-  <sub><strong>Leadlet</strong> · Your leads, one click away · <a href="https://leadlet.intalix.in">leadlet.intalix.in</a></sub>
+  <sub><strong>Leadlet</strong> · Your leads, one click away · <a href="https://leadlet.cloud">leadlet.cloud</a></sub>
 </p>
