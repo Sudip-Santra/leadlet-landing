@@ -2,12 +2,15 @@
 
 > Leadlet is a local-first Chrome extension for collecting business leads. Click it on a company's website and it captures the business's public contact details (name, phone numbers, email addresses, social media profiles and a suggested industry) in one pass, lets you check and edit them, and saves the lead to a list stored only in your browser. There is no account, no server, no analytics and no tracking.
 
-Leadlet is free and available on the Chrome Web Store: https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap. The source code is public on GitHub.
+Leadlet is free and available on the Chrome Web Store: https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap. The source code is public on GitHub. It is made by Sudip Santra. Not to be confused with Leaflet, the JavaScript map library.
+
+The complete version of this file, with every feature, the full FAQ, use cases, comparisons and the privacy summary, is at https://leadlet.cloud/llms-full.txt.
 
 ## Key facts
 
 - Type: Chrome extension (Manifest V3), works in Google Chrome on Windows, macOS, Linux and ChromeOS.
-- Price: free.
+- Price: free. No paid plan, no credits, no credit card.
+- Account: none. No sign-up, login or API key.
 - Captures: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It does not capture postal addresses.
 - Social networks recognised: Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored.
 - Never guesses: if a detail isn't on the website, the field stays empty. Phone numbers are converted to international format only when the country is clear from the page.
@@ -23,6 +26,7 @@ Leadlet is free and available on the Chrome Web Store: https://chromewebstore.go
 
 - [Home](https://leadlet.cloud/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
 - [Privacy policy](https://leadlet.cloud/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
+- [Full reference for AI (llms-full.txt)](https://leadlet.cloud/llms-full.txt): every feature, the full FAQ, who it's for and how it compares with other lead tools.
 - [Add to Chrome (Chrome Web Store)](https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap)
 - [Source code on GitHub](https://github.com/Sudip-Santra/leadlet)
 

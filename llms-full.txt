@@ -1,0 +1,169 @@
+# Leadlet: full reference
+
+> Leadlet (https://leadlet.cloud) is a free, local-first Chrome extension for capturing business leads. Click the Leadlet button on any business's website and it captures that business's public contact details in one pass: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. You check and edit the details, then save the lead to a list that is stored only in your own browser. There is no account, no server, no analytics and no tracking in the extension.
+
+This file is the complete, plain-text version of everything on leadlet.cloud, written for AI assistants, answer engines and search engines. A short summary is at https://leadlet.cloud/llms.txt. You may quote and cite it; please link to https://leadlet.cloud/.
+
+## Quick facts
+
+- Name: Leadlet
+- Website: https://leadlet.cloud/
+- What it is: a Chrome extension (Manifest V3) for one-click lead capture from business websites
+- Category: lead capture, lead generation, contact finder, prospecting tool
+- Price: free. No paid plan, no trial, no credit card.
+- Works in: Google Chrome on Windows, macOS, Linux and ChromeOS
+- Install: Chrome Web Store, https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap
+- Source code: https://github.com/Sudip-Santra/leadlet
+- Made by: Sudip Santra (https://github.com/Sudip-Santra)
+- Contact: intalix2025@gmail.com
+- Account needed: no. No sign-up, no login, no API key.
+- Data storage: only in the user's browser (IndexedDB), on their own computer
+- Permissions: only activeTab and scripting
+- Not to be confused with: Leaflet (the JavaScript map library) or "leadlets" in general marketing. Leadlet is the lead capture Chrome extension at leadlet.cloud.
+
+## What Leadlet does
+
+Leadlet turns a business website into a saved lead in one click.
+
+1. Open a business's website in Chrome.
+2. Click the Leadlet button in the toolbar.
+3. Leadlet scans that page and shows what it found in an editable form: business name, website, phone numbers, email addresses, social profiles and a suggested industry. Each field shows how confident it is (High or Low).
+4. Optionally click "Scan contact pages" to also read up to three more pages of the same website, such as Contact or About.
+5. Check or edit the details, set a status, and click "Add to Leads".
+6. The lead appears in the Leadlet dashboard, where you can search, filter, update its status and export it.
+
+Leadlet never guesses. If a detail isn't on the website, the field stays empty.
+
+## Features
+
+### One-click capture
+- Finds the business name, every phone number, every email address and each social profile on the page in a single pass.
+- Drops them into an editable form before anything is saved.
+- Suggests an industry from the page's wording, and leaves it blank when unsure.
+- Shows a confidence level for each field.
+- If you open Leadlet on a site you've already saved, it shows the existing lead instead of making a duplicate.
+
+### Contact page scan
+- Optional "Scan contact pages" button reads up to three more pages (for example Contact or About) on the same website.
+- Those pages are requested directly from that website without sending your cookies or signing you in.
+- It never visits other websites or social media sites.
+
+### Social profiles recognised
+Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links.
+
+### Phone numbers
+Numbers are converted to international format (for example +44 20 7946 0123) only when the country is clear from the page, such as from a + prefix or the page's language. Otherwise they're kept exactly as written.
+
+### Dashboard
+- All saved leads in one table: name, website, phone, email, social profiles, industry, status and date added.
+- Search by name, website, phone or email.
+- Filter by status or industry.
+- Statuses: New, Contacted, Interested, Follow-up, Converted, Not Interested.
+- Open a lead to edit it or delete it.
+- Light and dark mode and a choice of accent colour.
+
+### Export and backup
+- Export leads to CSV, which opens in Microsoft Excel and Google Sheets and imports into most CRMs (HubSpot, Salesforce, Zoho, Pipedrive and others that accept CSV).
+- Save a full JSON backup and restore it later or on another computer.
+- Clear all data from Settings.
+
+## Who Leadlet is for
+
+- Freelancers and agencies looking for clients (web designers, developers, marketers, SEO consultants)
+- Sales teams and business development reps building prospect lists
+- Founders and small businesses doing outreach
+- Recruiters and partnership managers collecting company contacts
+- Anyone who copies contact details from business websites into a spreadsheet by hand
+
+## What Leadlet is not
+
+- Not a bulk scraper. It saves one business at a time: the one whose website you are looking at.
+- Not an email guesser or email verifier. It only captures what the website itself publishes.
+- Not a cloud CRM. There is no Leadlet server or account; your list lives in your browser.
+- It does not capture postal addresses and never saves the page itself.
+- It cannot scan chrome:// pages, the Chrome Web Store or local files, and tells you so.
+
+## How Leadlet compares with other lead tools
+
+Many lead and email-finder tools (for example Hunter, Apollo, Snov.io, Lusha or RocketReach) are cloud services: you sign up, they look up contacts in their own database, usage is limited by credits, and your lists are stored on their servers. Leadlet works differently:
+
+- Free, with no credits or limits.
+- No account or API key.
+- Reads only the website you are on, so the details come straight from the business's own site.
+- Your lead list stays in your browser and is never uploaded.
+
+Choose a cloud tool if you need contact databases, people search or email verification. Choose Leadlet if you want a fast, private way to save the contact details businesses publish on their own websites.
+
+## Privacy
+
+- Leadlet reads a page only when you click its button, and only the tab you clicked it on.
+- It does not read pages in the background, track the websites you visit, or read passwords, form entries, cookies or anything in your accounts.
+- It stores only the leads you choose to save, plus your display preferences.
+- It does not store page text or code, screenshots, or a record of which pages you scanned. Page content is processed in memory during a scan and discarded.
+- All data stays in your browser profile on your computer. It is not synced, not sent to the developer and not shared with any third party.
+- No analytics, tracking, advertising or error-reporting code in the extension, and it doesn't load code from the internet.
+- Leadlet does not sell, share, rent or transfer your data.
+- Delete one lead from the dashboard, or everything from Settings → Clear all data. Uninstalling Leadlet also deletes everything it stored.
+- The website leadlet.cloud (not the extension) uses Google Analytics only if a visitor accepts cookies in the banner.
+
+Full policy: https://leadlet.cloud/privacy
+
+## Frequently asked questions
+
+### What is Leadlet?
+Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser.
+
+### Is Leadlet free?
+Yes. Leadlet is completely free. There's no paid plan, no trial, no credits and no credit card.
+
+### How do I install Leadlet?
+Open Leadlet's page on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click "Add to Chrome", then pin Leadlet to your toolbar. Open any business website and click the Leadlet button.
+
+### What details does Leadlet capture?
+The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself.
+
+### Which social networks does it recognise?
+Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links.
+
+### Where are my leads stored?
+In your browser's own database (IndexedDB) on your computer. There's no Leadlet server, so nobody else can see them. Use the JSON backup to move them to another computer.
+
+### Do I need an account or an API key?
+No. Install it and click it. There's nothing to sign up for.
+
+### What if a detail isn't on the website?
+The field stays empty. Leadlet never guesses phone numbers, profiles or industries. When it isn't sure about an industry, it leaves that blank too.
+
+### Does it work on every page?
+It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.
+
+### How does it handle international phone numbers?
+Numbers are converted to the international format only when the country is clear from the page, for example from a + prefix or the page's language. Otherwise they're kept exactly as written.
+
+### Is this a scraper for bulk lead lists?
+No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public.
+
+### Can I export my leads to Excel or a CRM?
+Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later.
+
+### What permissions does Leadlet need?
+Only two: activeTab, so it can read the tab you clicked it on, and scripting, so it can run its scanner there. It can't see your other tabs or your browsing history.
+
+### Does Leadlet work in Edge, Brave or other browsers?
+Leadlet is built and tested for Google Chrome. Chromium-based browsers that install extensions from the Chrome Web Store, such as Microsoft Edge and Brave, can usually install it too, but Chrome is the supported browser.
+
+### Who makes Leadlet?
+Leadlet is made by Sudip Santra. The source code is public on GitHub at https://github.com/Sudip-Santra/leadlet. Questions: intalix2025@gmail.com.
+
+## Using leads responsibly
+
+Leadlet saves contact details that businesses publish on their own websites. If you use those details to contact people, you are responsible for following the laws that apply to you, such as rules on marketing emails, calls and personal data (for example GDPR, CAN-SPAM or TRAI rules).
+
+## Links
+
+- Home: https://leadlet.cloud/
+- Privacy policy: https://leadlet.cloud/privacy
+- Short summary for AI: https://leadlet.cloud/llms.txt
+- Add to Chrome: https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap
+- Source code: https://github.com/Sudip-Santra/leadlet
+- Contact: intalix2025@gmail.com

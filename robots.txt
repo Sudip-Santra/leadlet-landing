@@ -38,4 +38,32 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Plain-text guides for AI assistants: /llms.txt (summary) and /llms-full.txt (everything)
 Sitemap: https://leadlet.cloud/sitemap.xml

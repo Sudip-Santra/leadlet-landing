@@ -116,10 +116,11 @@ The **Add to Chrome** links carry `utm_source=leadlet.cloud&utm_medium=website&u
 | | |
 |---|---|
 | **Head tags** | Unique title and description per page, canonical URL, `robots` meta, Open Graph and Twitter cards with `assets/img/og-image.png` (1200×630) |
-| **Structured data** | JSON-LD `@graph` on the home page: WebSite, WebPage, Person (author), SoftwareApplication (features, screenshots), FAQPage (mirrors the visible FAQ). WebPage and BreadcrumbList on `/privacy`. No price, ratings or reviews until the store listing is live |
+| **Structured data** | JSON-LD `@graph` on the home page: WebSite (with alternate names), Organization (logo, contact, `sameAs` to the Chrome Web Store and GitHub), Person (author), WebPage (`speakable`), SoftwareApplication (free offer, version, features, screenshots, keywords) and FAQPage (mirrors the visible FAQ word for word: keep them in step). WebPage and BreadcrumbList on `/privacy`. No ratings or reviews until real ones exist |
 | **Sitemap** | `sitemap.xml`: clean URLs with `lastmod`, plus image entries for the share image and screenshots |
 | **Robots** | `robots.txt` welcomes search engines and AI search and answer engines (ChatGPT, Claude, Perplexity, Gemini, Apple and others) |
-| **AI assistants** | `llms.txt`: a plain-text fact sheet about Leadlet with links |
+| **AI assistants** | `llms.txt` (short fact sheet) and `llms-full.txt` (every feature, the full FAQ, use cases, comparison and privacy summary), both linked from the home page head. Update `llms-full.txt` whenever the page copy or FAQ changes |
+| **IndexNow** | `ba94c3cb7be1ce68e9f5b448284462b0.txt` is the IndexNow key (Bing, which feeds ChatGPT search and Copilot, plus Yandex and others). After a deploy, ping `https://api.indexnow.org/indexnow?url=https://leadlet.cloud/&key=ba94c3cb7be1ce68e9f5b448284462b0` |
 | **Headings** | One `h1` per page and an ordered outline. The demo's fake website is kept out of the outline and out of search snippets (`data-nosnippet`) |
 | **404** | `404.html` is `noindex` and links back to the home page |
 

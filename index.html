@@ -22,8 +22,8 @@
     };
     try { if (localStorage.getItem('leadlet:consent') === 'granted') window.leadletLoadGtm(); } catch (e) {}
   </script>
-  <title>Leadlet - One-click lead capture Chrome extension</title>
-  <meta name="description" content="Leadlet is a Chrome extension that captures a business&#x27;s name, phones, emails and social profiles from its website in one click. No account. No tracking.">
+  <title>Leadlet - Free Chrome Extension for One-Click Lead Capture</title>
+  <meta name="description" content="Leadlet is a free Chrome extension that captures a business&#x27;s name, phones, emails and social profiles from its website in one click. No account. No tracking.">
   <link rel="canonical" href="https://leadlet.cloud/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Sudip Santra">
@@ -49,6 +49,8 @@
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/icon-128.png">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Leadlet summary for AI assistants">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Leadlet full reference for AI assistants">
   <link rel="preload" href="assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=20261209c">
@@ -61,11 +63,45 @@
       "@id": "https://leadlet.cloud/#website",
       "url": "https://leadlet.cloud/",
       "name": "Leadlet",
-      "description": "Leadlet is a Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
       "inLanguage": "en",
       "publisher": {
+        "@id": "https://leadlet.cloud/#organization"
+      },
+      "alternateName": [
+        "Leadlet Chrome Extension",
+        "leadlet.cloud"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://leadlet.cloud/#organization",
+      "name": "Leadlet",
+      "url": "https://leadlet.cloud/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://leadlet.cloud/#logo",
+        "url": "https://leadlet.cloud/assets/img/icon-128.png",
+        "width": 128,
+        "height": 128
+      },
+      "image": {
+        "@id": "https://leadlet.cloud/#logo"
+      },
+      "email": "intalix2025@gmail.com",
+      "founder": {
         "@id": "https://leadlet.cloud/#author"
-      }
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "intalix2025@gmail.com",
+        "availableLanguage": "en"
+      },
+      "sameAs": [
+        "https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap",
+        "https://github.com/Sudip-Santra/leadlet"
+      ]
     },
     {
       "@type": "Person",
@@ -77,8 +113,8 @@
       "@type": "WebPage",
       "@id": "https://leadlet.cloud/#webpage",
       "url": "https://leadlet.cloud/",
-      "name": "Leadlet - One-click lead capture Chrome extension",
-      "description": "Leadlet is a Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "name": "Leadlet - Free Chrome Extension for One-Click Lead Capture",
+      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
       "isPartOf": {
         "@id": "https://leadlet.cloud/#website"
       },
@@ -92,16 +128,27 @@
         "height": 630
       },
       "dateModified": "2026-12-09",
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".hero-sub",
+          ".faq summary",
+          ".faq details p"
+        ]
+      },
+      "mainEntity": {
+        "@id": "https://leadlet.cloud/#app"
+      }
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://leadlet.cloud/#app",
       "name": "Leadlet",
       "url": "https://leadlet.cloud/",
-      "description": "A local-first Chrome extension that captures a business's public contact details (name, phone numbers, email addresses, social media profiles and industry) from its website in one click, and keeps the lead list in your browser.",
+      "description": "Leadlet is a free, local-first Chrome extension that captures a business's public contact details (name, phone numbers, email addresses, social media profiles and industry) from its website in one click, and keeps the lead list in your browser. No account, no server, no tracking.",
       "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "Lead capture",
+      "applicationSubCategory": "Lead capture Chrome extension",
       "operatingSystem": "Windows, macOS, Linux, ChromeOS",
       "browserRequirements": "Requires Google Chrome",
       "featureList": [
@@ -134,6 +181,17 @@
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "url": "https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"
+      },
+      "alternateName": "Leadlet Chrome Extension",
+      "softwareVersion": "1.0.0",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://leadlet.cloud/#organization"
+      },
+      "keywords": "lead capture, lead generation, Chrome extension, contact finder, email finder, phone number extractor, social media profile finder, prospecting, sales leads, local-first",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Freelancers, agencies, sales teams and small businesses"
       }
     },
     {
@@ -150,6 +208,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Leadlet free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Leadlet is completely free. There's no paid plan, no trial, no credits and no credit card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install Leadlet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Leadlet on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click Add to Chrome, then pin it to your toolbar. Open any business website and click the Leadlet button."
           }
         },
         {
@@ -231,6 +305,22 @@
             "@type": "Answer",
             "text": "Only two: activeTab, so it can read the tab you clicked it on, and scripting, so it can run its scanner there. It can't see your other tabs or your browsing history."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Leadlet work in Edge or Brave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leadlet is built and tested for Google Chrome. Chromium browsers that install extensions from the Chrome Web Store, such as Microsoft Edge and Brave, can usually install it too, but Chrome is the supported browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who makes Leadlet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leadlet is made by Sudip Santra, and its source code is public on GitHub. For questions, email intalix2025@gmail.com."
+          }
         }
       ]
     }
@@ -294,7 +384,7 @@
         <div class="hero-copy">
         <p class="hero-eyebrow mono reveal"><span class="dot"></span>Chrome extension · Local-first</p>
         <h1 class="serif reveal">Your leads,<br>one click away.</h1>
-        <p class="hero-sub reveal">Click Leadlet on any business website and it captures the name, phone numbers, emails and social profiles in one pass. Check them, save them, follow up.</p>
+        <p class="hero-sub reveal">Leadlet is a free Chrome extension for lead capture. Click it on any business website and it captures the name, phone numbers, emails and social profiles in one pass. Check them, save them, follow up.</p>
         <div class="hero-cta reveal">
           <a class="btn btn-dark btn-lg js-store" href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=add_to_chrome" target="_blank" rel="noopener noreferrer">Add to Chrome <span class="arrow-sq"><svg><use href="#i-arrow"/></svg></span></a>
           <a class="btn btn-blue btn-lg" href="#product">See how it works <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -469,6 +559,10 @@
         <div class="faq">
           <details open><summary>What is Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser.</p></details>
+          <details><summary>Is Leadlet free?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Yes. Leadlet is completely free. There's no paid plan, no trial, no credits and no credit card.</p></details>
+          <details><summary>How do I install Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Open <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=faq" target="_blank" rel="noopener">Leadlet on the Chrome Web Store</a>, click Add to Chrome, then pin it to your toolbar. Open any business website and click the Leadlet button.</p></details>
           <details><summary>What details does Leadlet capture?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself.</p></details>
           <details><summary>Which social networks does it recognise?<svg class="ic"><use href="#i-chev"/></svg></summary>
@@ -489,6 +583,10 @@
             <p>Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later.</p></details>
           <details><summary>What permissions does Leadlet need?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Only two: activeTab, so it can read the tab you clicked it on, and scripting, so it can run its scanner there. It can't see your other tabs or your browsing history.</p></details>
+          <details><summary>Does Leadlet work in Edge or Brave?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Leadlet is built and tested for Google Chrome. Chromium browsers that install extensions from the Chrome Web Store, such as Microsoft Edge and Brave, can usually install it too, but Chrome is the supported browser.</p></details>
+          <details><summary>Who makes Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Leadlet is made by Sudip Santra, and its source code is public <a href="https://github.com/Sudip-Santra/leadlet" target="_blank" rel="noopener">on GitHub</a>. For questions, email intalix2025@gmail.com.</p></details>
         </div>
       </div>
     </section>
