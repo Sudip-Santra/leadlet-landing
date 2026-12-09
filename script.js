@@ -2,9 +2,9 @@
 (() => {
   'use strict';
 
-  /* Set STORE_URL to the Chrome Web Store listing once it's live.
-     Until then every "Add to Chrome" button opens a "Coming soon" dialog. */
-  const STORE_URL = '';
+  /* The Chrome Web Store listing. Every "Add to Chrome" button (.js-store) opens it in a new tab.
+     If this is ever emptied, the buttons fall back to a "Coming soon" dialog. */
+  const STORE_URL = 'https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap';
   const SOURCE_URL = 'https://github.com/Sudip-Santra/leadlet';
 
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;

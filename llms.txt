@@ -2,11 +2,12 @@
 
 > Leadlet is a local-first Chrome extension for collecting business leads. Click it on a company's website and it captures the business's public contact details (name, phone numbers, email addresses, social media profiles and a suggested industry) in one pass, lets you check and edit them, and saves the lead to a list stored only in your browser. There is no account, no server, no analytics and no tracking.
 
-Leadlet is not yet listed on the Chrome Web Store; it is coming soon. The source code is public on GitHub.
+Leadlet is free and available on the Chrome Web Store: https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap. The source code is public on GitHub.
 
 ## Key facts
 
 - Type: Chrome extension (Manifest V3), works in Google Chrome on Windows, macOS, Linux and ChromeOS.
+- Price: free.
 - Captures: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It does not capture postal addresses.
 - Social networks recognised: Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored.
 - Never guesses: if a detail isn't on the website, the field stays empty. Phone numbers are converted to international format only when the country is clear from the page.
@@ -22,6 +23,7 @@ Leadlet is not yet listed on the Chrome Web Store; it is coming soon. The source
 
 - [Home](https://leadlet.intalix.in/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
 - [Privacy policy](https://leadlet.intalix.in/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
+- [Add to Chrome (Chrome Web Store)](https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap)
 - [Source code on GitHub](https://github.com/Sudip-Santra/leadlet)
 
 ## Contact

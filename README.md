@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://leadlet.intalix.in"><strong>leadlet.intalix.in</strong></a> ·
+  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"><strong>Add to Chrome</strong></a> ·
   <a href="https://github.com/Sudip-Santra/leadlet"><strong>Extension code</strong></a> ·
   <a href="#previews"><strong>Previews</strong></a> ·
   <a href="#whats-in-this-repository"><strong>Website code</strong></a>
@@ -19,7 +20,7 @@
 
 <p align="center">
   <img alt="Chrome extension, Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest%20V3-2563eb">
-  <img alt="Chrome Web Store: coming soon" src="https://img.shields.io/badge/Web%20Store-coming%20soon-64748b">
+  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"><img alt="Available on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-available-2563eb"></a>
   <img alt="Local-first" src="https://img.shields.io/badge/data-local--first-1e40af">
   <img alt="Static site" src="https://img.shields.io/badge/site-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-1e3a8a">
   <img alt="No build step" src="https://img.shields.io/badge/build-none-334155">
@@ -84,7 +85,7 @@ index.html              Home: hero with a live capture demo, product, principles
 privacy/index.html      Privacy policy (served at /privacy)
 404.html                "Nothing to capture here" page, not indexed
 styles.css              All styles (hand-written, no framework)
-script.js               Demo animation, scroll reveals, FAQ animation, "Coming soon" dialog, footer year
+script.js               Demo animation, scroll reveals, FAQ animation, store links, footer year
 assets/fonts/           Self-hosted fonts: Instrument Serif, Inter, JetBrains Mono (woff2)
 assets/img/             Logo, icon, share image (og-image.png), extension screenshots
 .htaccess               HTTPS, clean URLs (/privacy), redirects, 404 page, compression, caching
@@ -99,7 +100,7 @@ robots.txt  sitemap.xml  llms.txt
 
 | To change | Edit |
 |---|---|
-| Where **Add to Chrome** goes | `STORE_URL` at the top of `script.js`. Empty (today) shows a "Coming soon" dialog; set it to the store listing once it's live and every button links there |
+| Where **Add to Chrome** goes | `STORE_URL` at the top of `script.js` (the [store listing](https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap)), and the `href` of every `.js-store` link in the three pages. If `STORE_URL` is emptied, the buttons show a "Coming soon" dialog instead |
 | The GitHub link | `SOURCE_URL` in `script.js`, and the GitHub button in each page's top bar |
 | Text, sections, FAQ | `index.html`. If you change an FAQ question or answer, change it in the JSON-LD `FAQPage` in the `<head>` too, word for word |
 | The privacy policy | `privacy/index.html` (keep it in step with `docs/privacy-policy.md` in the extension repo), then its "Last updated" date and `dateModified` |
