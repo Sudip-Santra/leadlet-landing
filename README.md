@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://leadlet.cloud"><strong>leadlet.cloud</strong></a> ·
-  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"><strong>Add to Chrome</strong></a> ·
+  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=leadlet-landing"><strong>Add to Chrome</strong></a> ·
   <a href="https://github.com/Sudip-Santra/leadlet"><strong>Extension code</strong></a> ·
   <a href="#previews"><strong>Previews</strong></a> ·
   <a href="#whats-in-this-repository"><strong>Website code</strong></a>
@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Chrome extension, Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest%20V3-2563eb">
-  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"><img alt="Available on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-available-2563eb"></a>
+  <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=leadlet-landing"><img alt="Available on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-available-2563eb"></a>
   <img alt="Local-first" src="https://img.shields.io/badge/data-local--first-1e40af">
   <img alt="Static site" src="https://img.shields.io/badge/site-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-1e3a8a">
   <img alt="No build step" src="https://img.shields.io/badge/build-none-334155">
@@ -108,6 +108,8 @@ robots.txt  sitemap.xml  llms.txt
 | A new page | A folder with an `index.html` (copy `privacy/`), a rewrite rule in `.htaccess`, an entry in `sitemap.xml` and a link in `llms.txt` |
 
 The site is behind Hostinger's CDN (Cloudflare), which caches `styles.css` and `script.js`. Every page links them with a version, e.g. `/styles.css?v=20261208`. **After changing either file, bump that number in all three pages** (`index.html`, `privacy/index.html`, `404.html`; today's date works), or visitors keep getting the old file.
+
+The **Add to Chrome** links carry `utm_source=leadlet.cloud&utm_medium=website&utm_campaign=add_to_chrome`, and the README links `utm_source=github`, so the Chrome Web Store's Google Analytics property shows where installs come from. The structured data keeps the clean store URL.
 
 ## SEO and AEO
 

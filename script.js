@@ -4,7 +4,7 @@
 
   /* The Chrome Web Store listing. Every "Add to Chrome" button (.js-store) opens it in a new tab.
      If this is ever emptied, the buttons fall back to a "Coming soon" dialog. */
-  const STORE_URL = 'https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap';
+  const STORE_URL = 'https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&utm_medium=website&utm_campaign=add_to_chrome';
   const SOURCE_URL = 'https://github.com/Sudip-Santra/leadlet';
 
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
