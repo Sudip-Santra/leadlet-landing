@@ -151,3 +151,7 @@ The site lives at **https://leadlet.cloud** (it moved from `leadlet.intalix.in` 
   <img src="assets/img/favicon.svg" width="28" height="28" alt=""><br>
   <sub><strong>Leadlet</strong> · Your leads, one click away · <a href="https://leadlet.cloud">leadlet.cloud</a></sub>
 </p>
+
+## License
+
+[MIT](LICENSE) © 2026 Sudip Santra
