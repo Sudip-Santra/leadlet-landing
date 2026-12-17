@@ -1,6 +1,6 @@
 # Leadlet
 
-> Leadlet is a local-first Chrome extension for collecting business leads. Click it on a company's website and it captures the business's public contact details (name, phone numbers, email addresses, social media profiles and a suggested industry) in one pass, lets you check and edit them, and saves the lead to a list stored only in your browser. There is no account, no server, no analytics and no tracking.
+> Leadlet is a local-first Chrome extension for collecting business leads. Click it on a company's website, or on a business open in Google Maps, and it captures the business's public contact details (name, phone numbers, email addresses, social media profiles and a suggested industry) in one pass, lets you check and edit them, and saves the lead to a list stored only in your browser. There is no account, no server, no analytics and no tracking.
 
 Leadlet is free and available on the Chrome Web Store: https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap. The source code is public on GitHub. It is made by Sudip Santra. Not to be confused with Leaflet, the JavaScript map library.
 
@@ -12,6 +12,7 @@ The complete version of this file, with every feature, the full FAQ, use cases, 
 - Price: free. No paid plan, no credits, no credit card.
 - Account: none. No sign-up, login or API key.
 - Captures: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It does not capture postal addresses.
+- Google Maps: on Google Maps, it captures the one business whose details panel is open: name, phone, website, Maps link, any profile links on the listing, and an industry from the business's category. Businesses without a website can be saved by their Maps link. It never reads the results list, scrolls or clicks, and it makes no requests. Maps listings rarely show email addresses.
 - Social networks recognised: Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored.
 - Never guesses: if a detail isn't on the website, the field stays empty. Phone numbers are converted to international format only when the country is clear from the page.
 - Deeper scan: optionally reads up to three more pages (such as Contact or About) on the same website, without sending cookies.
@@ -20,11 +21,12 @@ The complete version of this file, with every feature, the full FAQ, use cases, 
 - Permissions: only activeTab and scripting.
 - Dashboard: saved leads in one table with search, status (New, Contacted, Interested, Follow-up, Converted, Not Interested) and industry filters.
 - Export: CSV (opens in Excel and Google Sheets, imports into most CRMs) and a JSON backup that can be restored.
-- Not a bulk scraper: it saves one business at a time, the one whose website you are looking at.
+- Not a bulk scraper: it saves one business at a time, the website you are looking at or the business you have open on Google Maps.
+- Current version: 1.1.0 (added Google Maps capture).
 
 ## Pages
 
-- [Home](https://leadlet.cloud/): what Leadlet does, a live demo of a capture, the dashboard, export and backup, privacy principles and FAQ.
+- [Home](https://leadlet.cloud/): what Leadlet does, live demos of a website capture and a Google Maps capture, the dashboard, export and backup, privacy principles and FAQ.
 - [Privacy policy](https://leadlet.cloud/privacy): what Leadlet reads, what it stores, where data is kept and how to delete it.
 - [Full reference for AI (llms-full.txt)](https://leadlet.cloud/llms-full.txt): every feature, the full FAQ, who it's for and how it compares with other lead tools.
 - [Add to Chrome (Chrome Web Store)](https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap)

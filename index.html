@@ -23,7 +23,7 @@
     try { if (localStorage.getItem('leadlet:consent') === 'granted') window.leadletLoadGtm(); } catch (e) {}
   </script>
   <title>Leadlet - Free Chrome Extension for One-Click Lead Capture</title>
-  <meta name="description" content="Leadlet is a free Chrome extension that captures a business&#x27;s name, phones, emails and social profiles from its website in one click. No account. No tracking.">
+  <meta name="description" content="Leadlet is a free Chrome extension that captures a business&#x27;s name, phones, emails and social profiles from its website or Google Maps listing in one click. No account. No tracking.">
   <link rel="canonical" href="https://leadlet.cloud/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Sudip Santra">
@@ -35,7 +35,7 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://leadlet.cloud/">
   <meta property="og:title" content="Leadlet - Your leads, one click away">
-  <meta property="og:description" content="One click on a business website captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
+  <meta property="og:description" content="One click on a business website or Google Maps listing captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
   <meta property="og:image" content="https://leadlet.cloud/assets/img/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -43,7 +43,7 @@
   <meta property="og:image:alt" content="Leadlet: your leads, one click away. The Leadlet popup capturing a business website&#x27;s contact details.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Leadlet - Your leads, one click away">
-  <meta name="twitter:description" content="One click on a business website captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
+  <meta name="twitter:description" content="One click on a business website or Google Maps listing captures the name, phone numbers, emails and social profiles. Your list stays in your browser.">
   <meta name="twitter:image" content="https://leadlet.cloud/assets/img/og-image.png">
   <meta name="twitter:image:alt" content="Leadlet: your leads, one click away. The Leadlet popup capturing a business website&#x27;s contact details.">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
@@ -54,7 +54,7 @@
   <link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261209c">
+  <link rel="stylesheet" href="/styles.css?v=20261217a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,7 +64,7 @@
       "@id": "https://leadlet.cloud/#website",
       "url": "https://leadlet.cloud/",
       "name": "Leadlet",
-      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website or Google Maps listing in one click. No account. No tracking.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://leadlet.cloud/#organization"
@@ -115,7 +115,7 @@
       "@id": "https://leadlet.cloud/#webpage",
       "url": "https://leadlet.cloud/",
       "name": "Leadlet - Free Chrome Extension for One-Click Lead Capture",
-      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website in one click. No account. No tracking.",
+      "description": "Leadlet is a free Chrome extension that captures a business's name, phones, emails and social profiles from its website or Google Maps listing in one click. No account. No tracking.",
       "isPartOf": {
         "@id": "https://leadlet.cloud/#website"
       },
@@ -128,7 +128,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-17",
       "inLanguage": "en",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -147,7 +147,7 @@
       "@id": "https://leadlet.cloud/#app",
       "name": "Leadlet",
       "url": "https://leadlet.cloud/",
-      "description": "Leadlet is a free, local-first Chrome extension that captures a business's public contact details (name, phone numbers, email addresses, social media profiles and industry) from its website in one click, and keeps the lead list in your browser. No account, no server, no tracking.",
+      "description": "Leadlet is a free, local-first Chrome extension that captures a business's public contact details (name, phone numbers, email addresses, social media profiles and industry) from its website or its Google Maps listing in one click, and keeps the lead list in your browser. No account, no server, no tracking.",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Lead capture Chrome extension",
       "operatingSystem": "Windows, macOS, Linux, ChromeOS",
@@ -156,6 +156,8 @@
         "One-click capture of business name, phone numbers, emails and social profiles",
         "Editable preview before saving",
         "Optional scan of up to three contact and about pages on the same site",
+        "Google Maps capture: the business open in Maps, with its name, phone, website, Maps link, profile links and an industry from its category",
+        "Saves businesses that have no website, by their Google Maps link",
         "Recognises Instagram, Facebook, LinkedIn, X, YouTube, WhatsApp, Pinterest and TikTok profiles",
         "Dashboard with search, status and industry filters",
         "CSV export and JSON backup and restore",
@@ -163,6 +165,7 @@
       ],
       "screenshot": [
         "https://leadlet.cloud/assets/img/screenshot-1-capture.png",
+        "https://leadlet.cloud/assets/img/screenshot-5-google-maps.png",
         "https://leadlet.cloud/assets/img/screenshot-2-dashboard.png",
         "https://leadlet.cloud/assets/img/screenshot-4-settings.png"
       ],
@@ -184,12 +187,12 @@
         "url": "https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap"
       },
       "alternateName": "Leadlet Chrome Extension",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "isAccessibleForFree": true,
       "publisher": {
         "@id": "https://leadlet.cloud/#organization"
       },
-      "keywords": "lead capture, lead generation, Chrome extension, contact finder, email finder, phone number extractor, social media profile finder, prospecting, sales leads, local-first",
+      "keywords": "lead capture, lead generation, Chrome extension, contact finder, email finder, phone number extractor, social media profile finder, Google Maps leads, local business leads, prospecting, sales leads, local-first",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Freelancers, agencies, sales teams and small businesses"
@@ -208,7 +211,7 @@
           "name": "What is Leadlet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser."
+            "text": "Leadlet is a Chrome extension for collecting business leads. Click it on a company's website, or on a business you have open in Google Maps, and it finds the business name, phone numbers, email addresses and social media profiles, lets you check them, and saves the lead to a list in your browser."
           }
         },
         {
@@ -224,7 +227,7 @@
           "name": "How do I install Leadlet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open Leadlet on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click Add to Chrome, then pin it to your toolbar. Open any business website and click the Leadlet button."
+            "text": "Open Leadlet on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click Add to Chrome, then pin it to your toolbar. Open any business website, or a business on Google Maps, and click the Leadlet button."
           }
         },
         {
@@ -232,7 +235,31 @@
           "name": "What details does Leadlet capture?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself."
+            "text": "The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. On Google Maps it also saves the business's Maps link. It doesn't capture postal addresses, and it never saves the page itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Leadlet work on Google Maps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open a business on Google Maps so its details panel shows, then click the Leadlet button. It fills in the business's name, phone number, website, Maps link and any profile links on the listing, and suggests an industry from the business's category. It captures one business at a time. If no business is open, Leadlet shows you how to open one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Leadlet get email addresses from Google Maps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the listing shows one, which is rare. Most Maps listings show a phone number and a website but no email. Open the business's website and click Leadlet there to find its email addresses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save a business that has no website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A business captured from Google Maps can be saved with just its Maps link, so businesses without a website still make it into your list."
           }
         },
         {
@@ -272,7 +299,7 @@
           "name": "Does it work on every page?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so."
+            "text": "It works on normal http and https websites and on Google Maps. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so."
           }
         },
         {
@@ -288,7 +315,7 @@
           "name": "Is this a scraper for bulk lead lists?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public."
+            "text": "No. Leadlet saves one business at a time: the website you're looking at, or the one business you have open on Google Maps. It never reads the Maps results list, and it only takes what the business makes public."
           }
         },
         {
@@ -338,6 +365,8 @@
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
     <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 12h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -383,23 +412,24 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-wrap">
         <div class="hero-copy">
-        <p class="hero-eyebrow mono reveal"><span class="dot"></span>Chrome extension · Local-first</p>
+        <p class="hero-eyebrow mono reveal"><span class="dot"></span>Chrome extension · Websites &amp; Google Maps · Local-first</p>
         <h1 class="serif reveal">Your leads,<br>one click away.</h1>
-        <p class="hero-sub reveal">Leadlet is a free Chrome extension for lead capture. Click it on any business website and it captures the name, phone numbers, emails and social profiles in one pass. Check them, save them, follow up.</p>
+        <p class="hero-sub reveal">Leadlet is a free Chrome extension for lead capture. Click it on any business website or Google Maps listing and it captures the name, phone numbers, emails and social profiles in one pass. Check them, save them, follow up.</p>
         <div class="hero-cta reveal">
           <a class="btn btn-dark btn-lg js-store" href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=add_to_chrome" target="_blank" rel="noopener noreferrer">Add to Chrome <span class="arrow-sq"><svg><use href="#i-arrow"/></svg></span></a>
           <a class="btn btn-blue btn-lg" href="#product">See how it works <svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
         </div>
 
-        <div class="hero-vis reveal" id="capture-demo">
-          <div class="demo" id="demo" data-nosnippet role="img" aria-label="Animated demo: one click on a business website and Leadlet captures every contact detail at once">
+        <div class="hero-demos">
+        <figure class="hero-vis reveal" id="capture-demo">
+          <div class="demo" id="demo" data-nosnippet role="img" aria-label="Animated demo: one click on a business website and Leadlet captures every contact detail at once" data-found="7 found" data-cursor="230,400">
                 <div class="stage" id="stage">
                   <div class="browser">
                     <div class="b-bar">
                       <span class="dots"><i></i><i></i><i></i></span>
                       <span class="url"><svg class="ic"><use href="#i-globe"/></svg>sudip-studio.example</span>
-                      <span class="ext" id="demoExt"><svg><use href="#mark"/></svg></span>
+                      <span class="ext" id="demoExt" data-ext><svg><use href="#mark"/></svg></span>
                     </div>
                     <div class="site" id="site">
                       <div class="beam"></div>
@@ -407,7 +437,7 @@
                       <div class="s-hero">
                         <div>
                           <p class="s-kick">Interior design studio · London</p>
-                          <p class="s-title">Interiors that feel calm, warm and completely yours.</p>
+                          <p class="s-title" data-read>Interiors that feel calm, warm and completely yours.</p>
                           <span class="s-btn">Book a consultation</span>
                         </div>
                         <div class="s-art"><i></i><i></i></div>
@@ -424,7 +454,7 @@
                       <div class="p-site">
                         <svg class="ic"><use href="#i-globe"/></svg>
                         <span class="p-host">sudip-studio.example</span>
-                        <span class="p-status" id="pStatus"><span class="spin"></span><span class="txt">Scanning</span></span>
+                        <span class="p-status" id="pStatus" data-status><span class="spin"></span><span class="txt">Scanning</span></span>
                       </div>
                       <div class="p-body">
                         <div class="p-field"><label>Business name <span class="conf">High</span></label>
@@ -441,7 +471,7 @@
                         <div class="p-field"><label>Industry</label>
                           <div class="in"><span class="v">Interior Design</span></div></div>
                       </div>
-                      <div class="p-foot"><span class="p-deep"><svg class="ic"><use href="#i-scan"/></svg>Scan contact pages</span><span class="p-save" id="pSave">+ Add to Leads</span></div>
+                      <div class="p-foot"><span class="p-deep"><svg class="ic"><use href="#i-scan"/></svg>Scan contact pages</span><span class="p-save" id="pSave" data-save>+ Add to Leads</span></div>
                       <!-- Saved view: mirrors the extension's ExistingLead screen -->
                       <div class="p-site s-saved">
                         <svg class="ic"><use href="#i-globe"/></svg>
@@ -466,13 +496,118 @@
                           </dl>
                         </div>
                       </div>
-                      <div class="p-foot s-saved"><span></span><span class="p-save" id="pView">View lead <svg><use href="#i-up-right"/></svg></span></div>
+                      <div class="p-foot s-saved"><span></span><span class="p-save p-view" id="pView">View lead <svg><use href="#i-up-right"/></svg></span></div>
                     </div>
 
                     <div class="cursor" id="cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#0f172a" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
                   </div>
                 </div>
               </div>
+          <figcaption class="mono"><svg><use href="#i-globe"/></svg>On a business website</figcaption>
+        </figure>
+        <figure class="hero-vis reveal" id="maps-demo" style="--d:.24s">
+          <div class="demo" id="mapsDemo" data-nosnippet role="img" aria-label="Animated demo: one click on a business open in Google Maps and Leadlet fills in its name, website, Maps link, phone, profile and industry" data-found="3 found" data-cursor="400,330" data-delay="1800">
+                <div class="stage">
+                  <div class="browser">
+                    <div class="b-bar">
+                      <span class="dots"><i></i><i></i><i></i></span>
+                      <span class="url"><svg class="ic"><use href="#i-pin"/></svg>google.com/maps/place/Sudip+Studio</span>
+                      <span class="ext" data-ext><svg><use href="#mark"/></svg></span>
+                    </div>
+                    <div class="site mapsite">
+                      <div class="beam"></div>
+                      <div class="m-panel">
+                        <div class="m-search">interior designers near me</div>
+                        <div class="m-photo"><i></i></div>
+                        <div class="m-info">
+                          <p class="m-name"><span class="hl">Sudip Studio</span></p>
+                          <p class="m-rate">4.9 <i>★★★★★</i> (128)</p>
+                          <p class="m-cat"><span class="hl">Interior designer</span></p>
+                          <div class="m-tabs"><b>Overview</b><span>Reviews</span><span>About</span></div>
+                          <ul class="m-rows">
+                            <li><svg><use href="#i-pin"/></svg>12 Elm Row, London</li>
+                            <li><svg><use href="#i-clock"/></svg><span><em>Open</em> · Closes 6 pm</span></li>
+                            <li><svg><use href="#i-globe"/></svg><span class="hl" data-read>sudip-studio.example</span></li>
+                            <li><svg><use href="#i-phone"/></svg><span class="hl">020 7946 0123</span></li>
+                            <li class="m-links"><span class="hl">Instagram</span></li>
+                          </ul>
+                        </div>
+                      </div>
+                      <svg class="m-map" viewBox="0 0 460 464" preserveAspectRatio="xMinYMin slice" aria-hidden="true">
+                        <rect width="460" height="464" fill="#eef0ea"/>
+                        <path d="M0 330 C90 300 170 360 260 340 S400 280 460 300 L460 464 L0 464 Z" fill="#aadaff"/>
+                        <rect x="40" y="70" width="120" height="90" rx="4" fill="#c8e6c2"/>
+                        <rect x="300" y="150" width="110" height="80" rx="4" fill="#c8e6c2"/>
+                        <g stroke="#fff" stroke-linecap="round" fill="none">
+                          <path d="M0 210 L460 190" stroke-width="13"/>
+                          <path d="M230 0 L260 464" stroke-width="11"/>
+                          <path d="M0 40 L460 90" stroke-width="7"/>
+                          <path d="M110 0 L90 310" stroke-width="7"/>
+                          <path d="M0 270 L460 255" stroke-width="5"/>
+                          <path d="M370 0 L390 290" stroke-width="5"/>
+                        </g>
+                        <path d="M0 210 L460 190" stroke="#fde293" stroke-width="8" stroke-linecap="round"/>
+                        <text x="52" y="122" font-size="10" fill="#70757a">Elm Park</text>
+                        <text x="150" y="200" font-size="10" fill="#7a6a2b">High Street</text>
+                        <g transform="translate(78 262)"><path d="M0 -30 C-12 -30 -19 -21 -19 -12 C-19 2 0 14 0 14 C0 14 19 2 19 -12 C19 -21 12 -30 0 -30 Z" fill="#ea4335"/><circle cy="-12" r="6.5" fill="#a50e0e"/></g>
+                        <text x="100" y="252" font-size="11" font-weight="600" fill="#b3261e">Sudip Studio</text>
+                      </svg>
+                    </div>
+
+                    <div class="popup">
+                      <div class="p-head"><span class="tile sm"><svg><use href="#mark"/></svg></span><b>Leadlet</b><span class="p-dash">Dashboard</span></div>
+                      <div class="p-site">
+                        <svg class="ic"><use href="#i-pin"/></svg>
+                        <span class="p-host">Google Maps <span class="p-cat">· Interior designer</span></span>
+                        <span class="p-status" data-status><span class="spin"></span><span class="txt">Reading</span></span>
+                      </div>
+                      <div class="p-body">
+                        <div class="p-field"><label>Business name <span class="conf">High</span></label>
+                          <div class="in"><span class="v">Sudip Studio</span></div></div>
+                        <div class="p-field"><label>Website</label>
+                          <div class="in"><span class="v">https://sudip-studio.example</span></div></div>
+                        <div class="p-field"><label>Google Maps link</label>
+                          <div class="in"><span class="v">https://maps.google.com/?cid=4507850525288263295</span></div></div>
+                        <div class="p-field"><label>Phone <span class="conf">High</span></label>
+                          <div class="in"><span class="v">020 7946 0123</span></div></div>
+                        <div class="p-field"><label>Social links <span class="conf">High</span></label>
+                          <div class="in"><span class="v">https://www.instagram.com/sudipstudio</span><span class="plat">Instagram</span></div></div>
+                        <div class="p-field"><label>Industry</label>
+                          <div class="in"><span class="v">Interior Design</span></div></div>
+                      </div>
+                      <div class="p-foot"><span></span><span class="p-save" data-save>+ Add to Leads</span></div>
+                      <div class="p-site s-saved">
+                        <svg class="ic"><use href="#i-pin"/></svg>
+                        <span class="p-host">Google Maps</span>
+                        <span class="p-status done"><svg class="ic"><use href="#i-check"/></svg>Saved</span>
+                      </div>
+                      <div class="sv-body s-saved">
+                        <div class="sv-banner">
+                          <span class="sv-ic"><svg><use href="#i-circle-check"/></svg></span>
+                          <div><b>Saved to Leads</b><small>Set a status here, or open the lead to edit it.</small></div>
+                        </div>
+                        <div class="sv-card">
+                          <div class="sv-top">
+                            <div><b>Sudip Studio</b><small>sudip-studio.example</small></div>
+                            <span class="sv-select"><i></i>New<svg><use href="#i-chev"/></svg></span>
+                          </div>
+                          <dl>
+                            <div><dt><svg><use href="#i-phone"/></svg>Phone</dt><dd>020 7946 0123</dd></div>
+                            <div><dt><svg><use href="#i-pin"/></svg>Maps</dt><dd>maps.google.com/?cid=4507850525288263295</dd></div>
+                            <div><dt><svg><use href="#i-at"/></svg>Socials</dt><dd class="sv-badges"><span>Instagram</span></dd></div>
+                            <div><dt><svg><use href="#i-tag"/></svg>Industry</dt><dd>Interior Design</dd></div>
+                          </dl>
+                        </div>
+                      </div>
+                      <div class="p-foot s-saved"><span></span><span class="p-save p-view">View lead <svg><use href="#i-up-right"/></svg></span></div>
+                    </div>
+
+                    <div class="cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#0f172a" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+                  </div>
+                </div>
+              </div>
+          <figcaption class="mono"><svg><use href="#i-pin"/></svg>On Google Maps</figcaption>
+        </figure>
         </div>
       </div>
     </section>
@@ -480,7 +615,7 @@
     <!-- Product: stacked cards -->
     <section class="product" id="product">
       <div class="wrap">
-        <h2 class="serif section-title reveal">From website to pipeline</h2>
+        <h2 class="serif section-title reveal">From website or map to pipeline</h2>
 
         <div class="stack">
           <!-- 1. Capture (live demo) -->
@@ -496,12 +631,25 @@
             </div>
           </article>
 
-          <!-- 2. Dashboard -->
-          <article class="scard" id="dashboard" style="--n:1">
+          <!-- 2. Google Maps (still of the Maps demo) -->
+          <article class="scard" id="maps" style="--n:1">
             <div class="scard-copy">
-              <p class="mono kicker">02 · Dashboard</p>
+              <p class="mono kicker">02 · Google Maps</p>
+              <h3 class="serif">Capture straight from the map</h3>
+              <p>Open a business on Google Maps and click Leadlet. Its name, phone, website, Maps link and profile links fill in, with an industry from its category. One business at a time, even ones without a website.</p>
+              <a class="btn btn-blue" href="#faq">How it works on Maps <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="scard-vis fit">
+              <div class="demo-frame" id="mapsStill"></div>
+            </div>
+          </article>
+
+          <!-- 3. Dashboard -->
+          <article class="scard" id="dashboard" style="--n:2">
+            <div class="scard-copy">
+              <p class="mono kicker">03 · Dashboard</p>
               <h3 class="serif">Every lead in one place</h3>
-              <p>A fast, tidy table of everyone you've saved. Search by name, website, phone or email, filter by status or industry, and move each lead from New to Converted.</p>
+              <p>A fast, tidy table of everyone you've saved, from websites and from Google Maps. Search by name, website, phone or email, filter by status or industry, and move each lead from New to Converted.</p>
               <a class="btn btn-blue" href="#faq">Read the FAQ <svg class="ico"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="scard-vis bleed">
@@ -509,10 +657,10 @@
             </div>
           </article>
 
-          <!-- 3. Export -->
-          <article class="scard" id="export" style="--n:2">
+          <!-- 4. Export -->
+          <article class="scard" id="export" style="--n:3">
             <div class="scard-copy">
-              <p class="mono kicker">03 · Export &amp; backup</p>
+              <p class="mono kicker">04 · Export &amp; backup</p>
               <h3 class="serif">Take your list anywhere</h3>
               <p>Export to CSV for your spreadsheet or CRM. Back up everything to a JSON file and restore it on another computer, all from Settings.</p>
               <a class="btn btn-blue" href="#privacy">Where is my data? <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -531,7 +679,7 @@
         <div class="principles-copy reveal">
           <p class="mono kicker">Our principles</p>
           <h2 class="serif">Private by design,<br>not by setting</h2>
-          <p>There's no Leadlet server, so your leads can't be sent anywhere. Everything is stored in your browser's own database, and Leadlet only reads a page when you click it, on the site you're looking at.</p>
+          <p>There's no Leadlet server, so your leads can't be sent anywhere. Everything is stored in your browser's own database, and Leadlet only reads a page when you click it, on the site you're looking at. On Google Maps, it reads only the business you have open.</p>
           <a class="btn btn-blue" href="/privacy">Read the privacy policy <svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
         <ul class="tiles">
@@ -559,13 +707,19 @@
         </div>
         <div class="faq">
           <details open><summary>What is Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
-            <p>Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser.</p></details>
+            <p>Leadlet is a Chrome extension for collecting business leads. Click it on a company's website, or on a business you have open in Google Maps, and it finds the business name, phone numbers, email addresses and social media profiles, lets you check them, and saves the lead to a list in your browser.</p></details>
           <details><summary>Is Leadlet free?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Yes. Leadlet is completely free. There's no paid plan, no trial, no credits and no credit card.</p></details>
           <details><summary>How do I install Leadlet?<svg class="ic"><use href="#i-chev"/></svg></summary>
-            <p>Open <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=faq" target="_blank" rel="noopener">Leadlet on the Chrome Web Store</a>, click Add to Chrome, then pin it to your toolbar. Open any business website and click the Leadlet button.</p></details>
+            <p>Open <a href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=faq" target="_blank" rel="noopener">Leadlet on the Chrome Web Store</a>, click Add to Chrome, then pin it to your toolbar. Open any business website, or a business on Google Maps, and click the Leadlet button.</p></details>
           <details><summary>What details does Leadlet capture?<svg class="ic"><use href="#i-chev"/></svg></summary>
-            <p>The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself.</p></details>
+            <p>The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. On Google Maps it also saves the business's Maps link. It doesn't capture postal addresses, and it never saves the page itself.</p></details>
+          <details><summary>Does Leadlet work on Google Maps?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Yes. Open a business on Google Maps so its details panel shows, then click the Leadlet button. It fills in the business's name, phone number, website, Maps link and any profile links on the listing, and suggests an industry from the business's category. It captures one business at a time. If no business is open, Leadlet shows you how to open one.</p></details>
+          <details><summary>Can Leadlet get email addresses from Google Maps?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Only if the listing shows one, which is rare. Most Maps listings show a phone number and a website but no email. Open the business's website and click Leadlet there to find its email addresses.</p></details>
+          <details><summary>Can I save a business that has no website?<svg class="ic"><use href="#i-chev"/></svg></summary>
+            <p>Yes. A business captured from Google Maps can be saved with just its Maps link, so businesses without a website still make it into your list.</p></details>
           <details><summary>Which social networks does it recognise?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links.</p></details>
           <details><summary>Where are my leads stored?<svg class="ic"><use href="#i-chev"/></svg></summary>
@@ -575,11 +729,11 @@
           <details><summary>What if a detail isn't on the website?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>The field stays empty. Leadlet never guesses phone numbers, profiles or industries. When it isn't sure about an industry, it leaves that blank too.</p></details>
           <details><summary>Does it work on every page?<svg class="ic"><use href="#i-chev"/></svg></summary>
-            <p>It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.</p></details>
+            <p>It works on normal http and https websites and on Google Maps. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.</p></details>
           <details><summary>How does it handle international phone numbers?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Numbers are converted to the international format only when the country is clear from the page, for example from a + prefix or the page's language. Otherwise they're kept exactly as written.</p></details>
           <details><summary>Is this a scraper for bulk lead lists?<svg class="ic"><use href="#i-chev"/></svg></summary>
-            <p>No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public.</p></details>
+            <p>No. Leadlet saves one business at a time: the website you're looking at, or the one business you have open on Google Maps. It never reads the Maps results list, and it only takes what the business makes public.</p></details>
           <details><summary>Can I export my leads to Excel or a CRM?<svg class="ic"><use href="#i-chev"/></svg></summary>
             <p>Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later.</p></details>
           <details><summary>What permissions does Leadlet need?<svg class="ic"><use href="#i-chev"/></svg></summary>
@@ -600,7 +754,7 @@
           <span class="cross-h" aria-hidden="true"></span>
           <span class="cross-star" aria-hidden="true"><svg><use href="#mark"/></svg></span>
           <div class="cta-copy">
-            <h2 class="serif">Every business website.<br>One click to a lead.</h2>
+            <h2 class="serif">Every website and map listing.<br>One click to a lead.</h2>
             <p>Add Leadlet to Chrome and save your first lead in under a minute.</p>
             <div class="hero-cta left">
               <a class="btn btn-white btn-lg js-store" href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=add_to_chrome" target="_blank" rel="noopener noreferrer">Add to Chrome <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -614,7 +768,7 @@
     <!-- Dark band -->
     <section class="band">
       <div class="band-grid">
-        <a class="band-col" href="#product"><h3 class="serif">Explore Leadlet</h3><p>Capture, review, dashboard and export, start to finish.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="band-col" href="#product"><h3 class="serif">Explore Leadlet</h3><p>Websites, Google Maps, dashboard and export, start to finish.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
         <a class="band-col" href="/privacy"><h3 class="serif">Privacy</h3><p>Exactly what Leadlet reads, stores and never touches.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
         <a class="band-col js-store" href="https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap?utm_source=leadlet.cloud&amp;utm_medium=website&amp;utm_campaign=add_to_chrome" target="_blank" rel="noopener noreferrer"><h3 class="serif">Get started</h3><p>Add it to Chrome. No account needed.</p><span class="arrow-sq lg"><svg><use href="#i-arrow"/></svg></span></a>
       </div>
@@ -627,6 +781,7 @@
         <a class="brand big" href="#top" aria-label="Leadlet home"><span class="tile"><svg><use href="#mark"/></svg></span><span class="wordmark">Leadlet</span></a>
         <nav class="f-links" aria-label="Footer">
           <a href="#capture">Capture</a>
+          <a href="#maps">Google Maps</a>
           <a href="#dashboard">Dashboard</a>
           <a href="#export">Export &amp; backup</a>
           <a href="/privacy">Privacy</a>
@@ -639,6 +794,6 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=20261209c" defer></script>
+  <script src="/script.js?v=20261217a" defer></script>
 </body>
 </html>

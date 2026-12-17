@@ -1,6 +1,6 @@
 # Leadlet: full reference
 
-> Leadlet (https://leadlet.cloud) is a free, local-first Chrome extension for capturing business leads. Click the Leadlet button on any business's website and it captures that business's public contact details in one pass: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. You check and edit the details, then save the lead to a list that is stored only in your own browser. There is no account, no server, no analytics and no tracking in the extension.
+> Leadlet (https://leadlet.cloud) is a free, local-first Chrome extension for capturing business leads. Click the Leadlet button on any business's website, or on a business open in Google Maps, and it captures that business's public contact details in one pass: business name, website, phone numbers, email addresses, social media profiles and a suggested industry. You check and edit the details, then save the lead to a list that is stored only in your own browser. There is no account, no server, no analytics and no tracking in the extension.
 
 This file is the complete, plain-text version of everything on leadlet.cloud, written for AI assistants, answer engines and search engines. A short summary is at https://leadlet.cloud/llms.txt. You may quote and cite it; please link to https://leadlet.cloud/.
 
@@ -8,8 +8,9 @@ This file is the complete, plain-text version of everything on leadlet.cloud, wr
 
 - Name: Leadlet
 - Website: https://leadlet.cloud/
-- What it is: a Chrome extension (Manifest V3) for one-click lead capture from business websites
-- Category: lead capture, lead generation, contact finder, prospecting tool
+- What it is: a Chrome extension (Manifest V3) for one-click lead capture from business websites and Google Maps listings
+- Current version: 1.1.0 (added Google Maps capture)
+- Category: lead capture, lead generation, contact finder, Google Maps leads, prospecting tool
 - Price: free. No paid plan, no trial, no credit card.
 - Works in: Google Chrome on Windows, macOS, Linux and ChromeOS
 - Install: Chrome Web Store, https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap
@@ -34,6 +35,15 @@ Leadlet turns a business website into a saved lead in one click.
 
 Leadlet never guesses. If a detail isn't on the website, the field stays empty.
 
+On Google Maps it works the same way, for one business at a time:
+
+1. Search Google Maps (for example "hair salons near me") and click a business so its details panel opens.
+2. Click the Leadlet button.
+3. Leadlet fills in the business's name, phone number, website, Maps link and any profile links shown on the listing, and suggests an industry from the business's category.
+4. Check the details and click "Add to Leads". For the next business, open it in Maps and click Leadlet again.
+
+If no business is open, Leadlet shows these steps instead.
+
 ## Features
 
 ### One-click capture
@@ -42,6 +52,14 @@ Leadlet never guesses. If a detail isn't on the website, the field stays empty.
 - Suggests an industry from the page's wording, and leaves it blank when unsure.
 - Shows a confidence level for each field.
 - If you open Leadlet on a site you've already saved, it shows the existing lead instead of making a duplicate.
+
+### Google Maps capture
+- Captures the one business whose details panel is open in Google Maps.
+- Fills in its name, phone number, website, Maps link (saved as a canonical maps.google.com link) and any profile links on the listing, such as Instagram or WhatsApp.
+- Suggests an industry from the business's Maps category (for example "Hair salon" becomes Beauty & Wellness, "Chartered accountant" becomes Professional Services). A category that matches no industry is marked Other; an unclear one is left empty.
+- Saves businesses that have no website, by their Maps link. A business saved from its website and from Maps is recognised as the same lead.
+- Never reads the results list, reviews or postal address, never scrolls or clicks, and makes no requests to Google or anyone else.
+- Maps listings rarely show email addresses. To find a business's email, open its website and click Leadlet there.
 
 ### Contact page scan
 - Optional "Scan contact pages" button reads up to three more pages (for example Contact or About) on the same website.
@@ -55,7 +73,7 @@ Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and Tik
 Numbers are converted to international format (for example +44 20 7946 0123) only when the country is clear from the page, such as from a + prefix or the page's language. Otherwise they're kept exactly as written.
 
 ### Dashboard
-- All saved leads in one table: name, website, phone, email, social profiles, industry, status and date added.
+- All saved leads in one table: name, website (or Google Maps link), phone, email, social profiles, industry, status and date added.
 - Search by name, website, phone or email.
 - Filter by status or industry.
 - Statuses: New, Contacted, Interested, Follow-up, Converted, Not Interested.
@@ -63,7 +81,7 @@ Numbers are converted to international format (for example +44 20 7946 0123) onl
 - Light and dark mode and a choice of accent colour.
 
 ### Export and backup
-- Export leads to CSV, which opens in Microsoft Excel and Google Sheets and imports into most CRMs (HubSpot, Salesforce, Zoho, Pipedrive and others that accept CSV).
+- Export leads to CSV (with a Google Maps column), which opens in Microsoft Excel and Google Sheets and imports into most CRMs (HubSpot, Salesforce, Zoho, Pipedrive and others that accept CSV).
 - Save a full JSON backup and restore it later or on another computer.
 - Clear all data from Settings.
 
@@ -77,7 +95,7 @@ Numbers are converted to international format (for example +44 20 7946 0123) onl
 
 ## What Leadlet is not
 
-- Not a bulk scraper. It saves one business at a time: the one whose website you are looking at.
+- Not a bulk scraper. It saves one business at a time: the website you are looking at, or the one business you have open on Google Maps. It never collects the Maps results list.
 - Not an email guesser or email verifier. It only captures what the website itself publishes.
 - Not a cloud CRM. There is no Leadlet server or account; your list lives in your browser.
 - It does not capture postal addresses and never saves the page itself.
@@ -89,7 +107,7 @@ Many lead and email-finder tools (for example Hunter, Apollo, Snov.io, Lusha or 
 
 - Free, with no credits or limits.
 - No account or API key.
-- Reads only the website you are on, so the details come straight from the business's own site.
+- Reads only the website you are on, or the Google Maps listing you have open, so the details come straight from what the business publishes.
 - Your lead list stays in your browser and is never uploaded.
 
 Choose a cloud tool if you need contact databases, people search or email verification. Choose Leadlet if you want a fast, private way to save the contact details businesses publish on their own websites.
@@ -97,6 +115,7 @@ Choose a cloud tool if you need contact databases, people search or email verifi
 ## Privacy
 
 - Leadlet reads a page only when you click its button, and only the tab you clicked it on.
+- On Google Maps it reads only the business you have open: not reviews, not other results. It does not scroll, click or request any page.
 - It does not read pages in the background, track the websites you visit, or read passwords, form entries, cookies or anything in your accounts.
 - It stores only the leads you choose to save, plus your display preferences.
 - It does not store page text or code, screenshots, or a record of which pages you scanned. Page content is processed in memory during a scan and discarded.
@@ -111,16 +130,25 @@ Full policy: https://leadlet.cloud/privacy
 ## Frequently asked questions
 
 ### What is Leadlet?
-Leadlet is a Chrome extension for collecting business leads. Click it on a company's website and it finds the business name, phone numbers, email addresses and social media profiles on that site, lets you check them, and saves the lead to a list in your browser.
+Leadlet is a Chrome extension for collecting business leads. Click it on a company's website, or on a business you have open in Google Maps, and it finds the business name, phone numbers, email addresses and social media profiles, lets you check them, and saves the lead to a list in your browser.
 
 ### Is Leadlet free?
 Yes. Leadlet is completely free. There's no paid plan, no trial, no credits and no credit card.
 
 ### How do I install Leadlet?
-Open Leadlet's page on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click "Add to Chrome", then pin Leadlet to your toolbar. Open any business website and click the Leadlet button.
+Open Leadlet's page on the Chrome Web Store (https://chromewebstore.google.com/detail/leadlet/oclmnlflpieiibhmcckhckcapfbcinap), click "Add to Chrome", then pin Leadlet to your toolbar. Open any business website, or a business on Google Maps, and click the Leadlet button.
 
 ### What details does Leadlet capture?
-The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. It doesn't capture postal addresses, and it never saves the page itself.
+The business name, website, phone numbers, email addresses, social media profiles and a suggested industry. On Google Maps it also saves the business's Maps link. It doesn't capture postal addresses, and it never saves the page itself.
+
+### Does Leadlet work on Google Maps?
+Yes. Open a business on Google Maps so its details panel shows, then click the Leadlet button. It fills in the business's name, phone number, website, Maps link and any profile links on the listing, and suggests an industry from the business's category. It captures one business at a time. If no business is open, Leadlet shows you how to open one.
+
+### Can Leadlet get email addresses from Google Maps?
+Only if the listing shows one, which is rare. Most Maps listings show a phone number and a website but no email. Open the business's website and click Leadlet there to find its email addresses.
+
+### Can I save a business that has no website?
+Yes. A business captured from Google Maps can be saved with just its Maps link, so businesses without a website still make it into your list.
 
 ### Which social networks does it recognise?
 Instagram, Facebook, LinkedIn, X (Twitter), YouTube, WhatsApp, Pinterest and TikTok. Share buttons, login pages and single posts are ignored, so you get the business's own profile links.
@@ -135,13 +163,13 @@ No. Install it and click it. There's nothing to sign up for.
 The field stays empty. Leadlet never guesses phone numbers, profiles or industries. When it isn't sure about an industry, it leaves that blank too.
 
 ### Does it work on every page?
-It works on normal http and https websites. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.
+It works on normal http and https websites and on Google Maps. Browser pages like chrome://, the Chrome Web Store and local files can't be scanned, and Leadlet tells you so.
 
 ### How does it handle international phone numbers?
 Numbers are converted to the international format only when the country is clear from the page, for example from a + prefix or the page's language. Otherwise they're kept exactly as written.
 
 ### Is this a scraper for bulk lead lists?
-No. Leadlet saves one business at a time, the one whose website you're looking at, and only what the site itself makes public.
+No. Leadlet saves one business at a time: the website you're looking at, or the one business you have open on Google Maps. It never reads the Maps results list, and it only takes what the business makes public.
 
 ### Can I export my leads to Excel or a CRM?
 Yes. Export your leads as a CSV file, which opens in Excel and Google Sheets and can be imported into most CRMs. You can also save a full JSON backup and restore it later.

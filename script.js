@@ -137,117 +137,128 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
   $$('.reveal').forEach((el) => io.observe(el));
 
-  /* ---------- Demo: scale the fixed 760x470 stage to its box ---------- */
-  const demo = $('#demo');
-  if (!demo) return; // pages without the demo (e.g. /privacy)
-  const stage = $('#stage');
-  const fit = () => stage.style.setProperty('--s', String(demo.clientWidth / 760));
-  new ResizeObserver(fit).observe(demo);
-  fit();
+  /* ---------- Demos: the website capture and the Google Maps capture, side by side ---------- */
+  const demos = $$('.demo[data-found]');
+  if (!demos.length) return; // pages without demos (e.g. /privacy)
 
-  /* ---------- Capture card: a still copy of the demo, frozen at "7 found" ---------- */
-  const still = $('#captureStill');
-  if (still) {
-    const copy = demo.cloneNode(true);
+  // Each demo is a fixed 760x500 stage, scaled to its box.
+  const fitStage = (box) => {
+    const st = $('.stage', box);
+    const fit = () => st.style.setProperty('--s', String(box.clientWidth / 760));
+    new ResizeObserver(fit).observe(box);
+    fit();
+  };
+
+  /* ---------- Product cards: still copies of a demo, frozen after the capture ---------- */
+  const makeStill = (src, holder, label) => {
+    if (!src || !holder) return;
+    const copy = src.cloneNode(true);
     copy.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
     copy.removeAttribute('id');
-    copy.setAttribute('aria-label', 'The Leadlet popup open on a business website, showing the name, phones, email and social profiles it found');
+    copy.removeAttribute('data-found');
+    copy.setAttribute('aria-label', label);
     $('.cursor', copy).remove();
     $('.popup', copy).classList.add('open', 'filled');
-    const st = $('.p-status', copy);
+    const st = $('[data-status]', copy);
     st.classList.add('done');
-    $('.txt', st).textContent = '7 found';
-    still.append(copy);
-    const cStage = $('.stage', copy);
-    const cFit = () => cStage.style.setProperty('--s', String(copy.clientWidth / 760));
-    new ResizeObserver(cFit).observe(copy);
-    cFit();
-  }
-
-  /* ---------- Demo: one click captures everything ---------- */
-  const popup = $('#popup');
-  const site = $('#site');
-  const ext = $('#demoExt');
-  const cursor = $('#cursor');
-  const saveBtn = $('#pSave');
-  const headline = $('.s-hero .s-title', site);
-  const status = $('#pStatus');
-  const statusTxt = $('.txt', status);
-  $$('.in', popup).forEach((el, i) => el.style.setProperty('--i', String(i)));
-  const FOUND = 7; // name, 2 phones, 1 email, 3 profiles
-
-  let visible = false;
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.3 }).observe(demo);
-  const ready = async () => { while (!visible || document.hidden) await wait(250); };
-
-  // Cursor coordinates are stage pixels (unscaled), so sum offsets rather than client rects.
-  const pointAt = (el, fx = 0.5, fy = 0.5) => {
-    let x = 0, y = 0, n = el;
-    while (n && n !== stage) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent; }
-    cursor.style.setProperty('--x', `${x + el.offsetWidth * fx}px`);
-    cursor.style.setProperty('--y', `${y + el.offsetHeight * fy}px`);
+    $('.txt', st).textContent = src.dataset.found;
+    holder.append(copy);
+    fitStage(copy);
   };
-  const press = async (el) => { el.classList.add('press'); await wait(170); el.classList.remove('press'); };
+  makeStill($('#demo'), $('#captureStill'), 'The Leadlet popup open on a business website, showing the name, phones, email and social profiles it found');
+  makeStill($('#mapsDemo'), $('#mapsStill'), 'The Leadlet popup open on a business in Google Maps, showing its name, website, Maps link, phone, profile and industry');
 
-  const reset = () => {
-    popup.classList.remove('open', 'filled', 'saved');
-    site.classList.remove('scanning', 'found');
-    status.classList.remove('done');
-    statusTxt.textContent = 'Scanning';
-    cursor.style.setProperty('--x', '230px');
-    cursor.style.setProperty('--y', '400px');
-  };
+  /* ---------- One click captures everything ---------- */
+  const runDemo = (demo) => {
+    const stage = $('.stage', demo);
+    const popup = $('.popup', demo);
+    const site = $('.site', demo);
+    const ext = $('[data-ext]', demo);
+    const cursor = $('.cursor', demo);
+    const saveBtn = $('[data-save]', demo);
+    const readAt = $('[data-read]', site);
+    const status = $('[data-status]', popup);
+    const statusTxt = $('.txt', status);
+    const startTxt = statusTxt.textContent;
+    const [cx, cy] = (demo.dataset.cursor || '230,400').split(',');
+    $$('.in', popup).forEach((el, i) => el.style.setProperty('--i', String(i)));
+    fitStage(demo);
 
-  const loop = async () => {
-    for (;;) {
-      reset();
-      await wait(600);
-      await ready();
-
-      pointAt(ext, 0.55, 0.6);
-      await wait(1050);
-      await press(ext);
-
-      // The popup opens on its skeleton while the page is scanned in a single pass...
-      popup.classList.add('open');
-      site.classList.add('scanning');
-      // The cursor drifts back onto the page while it is read (it rests on "calm, warm").
-      pointAt(headline, 0.68, 0.28);
-      await wait(620);
-      site.classList.add('found');
-      await wait(480);
-
-      // ...and every field lands at once.
-      popup.classList.add('filled');
+    if (reduceMotion) {
+      popup.classList.add('open', 'filled');
       status.classList.add('done');
-      statusTxt.textContent = `${FOUND} found`;
-      await wait(1200);
-      site.classList.remove('found');
-      await wait(1000);
-
-      await ready();
-      pointAt(saveBtn, 0.4, 0.6);
-      await wait(1050);
-      await press(saveBtn);
-
-      // Saved: the popup switches to the same "Saved to Leads" screen the extension shows.
-      popup.classList.add('saved');
-      await wait(3400);
-
-      popup.classList.remove('open');
-      site.classList.remove('scanning');
-      await wait(350);
-      popup.classList.remove('saved');
-      await wait(600);
+      statusTxt.textContent = demo.dataset.found;
+      cursor.style.display = 'none';
+      return;
     }
-  };
 
-  if (reduceMotion) {
-    popup.classList.add('open', 'filled');
-    status.classList.add('done');
-    statusTxt.textContent = `${FOUND} found`;
-    cursor.style.display = 'none';
-  } else {
+    let visible = false;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.3 }).observe(demo);
+    const ready = async () => { while (!visible || document.hidden) await wait(250); };
+
+    // Cursor coordinates are stage pixels (unscaled), so sum offsets rather than client rects.
+    const pointAt = (el, fx = 0.5, fy = 0.5) => {
+      let x = 0, y = 0, n = el;
+      while (n && n !== stage) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent; }
+      cursor.style.setProperty('--x', `${x + el.offsetWidth * fx}px`);
+      cursor.style.setProperty('--y', `${y + el.offsetHeight * fy}px`);
+    };
+    const press = async (el) => { el.classList.add('press'); await wait(170); el.classList.remove('press'); };
+
+    const reset = () => {
+      popup.classList.remove('open', 'filled', 'saved');
+      site.classList.remove('scanning', 'found');
+      status.classList.remove('done');
+      statusTxt.textContent = startTxt;
+      cursor.style.setProperty('--x', `${cx}px`);
+      cursor.style.setProperty('--y', `${cy}px`);
+    };
+
+    const loop = async () => {
+      reset();
+      await wait(Number(demo.dataset.delay || 0)); // the second demo starts a beat later
+      for (;;) {
+        reset();
+        await wait(600);
+        await ready();
+
+        pointAt(ext, 0.55, 0.6);
+        await wait(1050);
+        await press(ext);
+
+        // The popup opens on its skeleton while the page is read in a single pass...
+        popup.classList.add('open');
+        site.classList.add('scanning');
+        if (readAt) pointAt(readAt, 0.68, 0.28);
+        await wait(620);
+        site.classList.add('found');
+        await wait(480);
+
+        // ...and every field lands at once.
+        popup.classList.add('filled');
+        status.classList.add('done');
+        statusTxt.textContent = demo.dataset.found;
+        await wait(1200);
+        site.classList.remove('found');
+        await wait(1000);
+
+        await ready();
+        pointAt(saveBtn, 0.4, 0.6);
+        await wait(1050);
+        await press(saveBtn);
+
+        // Saved: the popup switches to the same "Saved to Leads" screen the extension shows.
+        popup.classList.add('saved');
+        await wait(3400);
+
+        popup.classList.remove('open');
+        site.classList.remove('scanning');
+        await wait(350);
+        popup.classList.remove('saved');
+        await wait(600);
+      }
+    };
     loop();
-  }
+  };
+  demos.forEach(runDemo);
 })();

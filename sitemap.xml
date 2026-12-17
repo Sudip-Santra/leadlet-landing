@@ -3,13 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://leadlet.cloud/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image><image:loc>https://leadlet.cloud/assets/img/og-image.png</image:loc></image:image>
+    <image:image><image:loc>https://leadlet.cloud/assets/img/screenshot-5-google-maps.png</image:loc></image:image>
     <image:image><image:loc>https://leadlet.cloud/assets/img/screenshot-2-dashboard.png</image:loc></image:image>
     <image:image><image:loc>https://leadlet.cloud/assets/img/screenshot-4-settings.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://leadlet.cloud/privacy</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

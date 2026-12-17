@@ -111,12 +111,12 @@ p { text-wrap: pretty; }
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
 .reveal.is-in { opacity: 1; transform: none; }
 
-/* ---------- Hero: copy left, live demo right ---------- */
+/* ---------- Hero: centred copy, then two live demos (website, Google Maps) ---------- */
 .hero { position: relative; padding: 72px 0 104px; overflow: hidden; }
 .hero-bg {
   position: absolute; inset: 0; pointer-events: none;
   background-image:
-    radial-gradient(ellipse 45% 55% at 72% 55%, color-mix(in oklab, var(--accent) 16%, transparent), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 50% 72%, color-mix(in oklab, var(--accent) 16%, transparent), transparent 70%),
     linear-gradient(rgb(15 23 42 / .05) 1px, transparent 1px),
     linear-gradient(90deg, rgb(15 23 42 / .05) 1px, transparent 1px);
   background-size: 100% 100%, 48px 48px, 48px 48px;
@@ -125,22 +125,26 @@ p { text-wrap: pretty; }
 }
 .hero-wrap {
   position: relative; width: min(1400px, 100% - 64px); margin-inline: auto;
-  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center;
+  display: flex; flex-direction: column; align-items: center; gap: 56px;
 }
+.hero-copy { display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 880px; }
 .hero-eyebrow {
   display: inline-flex; align-items: center; gap: 8px; height: 26px; padding: 0 10px;
   border: 1px solid var(--line); border-radius: var(--r); background: var(--white); color: var(--ink-2); font-size: 11px;
 }
 .hero-eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .hero h1 { margin-top: 22px; font-size: clamp(52px, 5.6vw, 88px); line-height: .98; letter-spacing: -0.015em; --d: .04s; }
-.hero-sub { max-width: 500px; margin-top: 22px; font-size: 19px; line-height: 1.5; color: var(--ink-2); letter-spacing: -0.025em; --d: .08s; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 30px; --d: .12s; }
+.hero-sub { max-width: 640px; margin-top: 22px; margin-inline: auto; font-size: 19px; line-height: 1.5; color: var(--ink-2); letter-spacing: -0.025em; --d: .08s; }
+.hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 30px; --d: .12s; }
 .hero-cta.left { justify-content: flex-start; }
-.hero-vis { text-align: left;
+.hero-demos { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.hero-vis { margin: 0; text-align: left; min-width: 0;
   padding: 10px; border: 1px solid var(--line); border-radius: var(--r);
   background: color-mix(in oklab, var(--white) 70%, transparent);
   --d: .18s;
 }
+.hero-vis figcaption { display: flex; align-items: center; justify-content: center; gap: 7px; padding: 12px 0 3px; color: var(--ink-2); }
+.hero-vis figcaption svg { width: 14px; height: 14px; color: var(--accent); }
 
 /* ---------- Product: stacked sticky cards ---------- */
 .product { padding: 56px 0 120px; }
@@ -281,8 +285,33 @@ p { text-wrap: pretty; }
 .sv-card dd em { font-style: normal; color: var(--muted); font-size: 10.5px; margin-left: 4px; }
 .sv-badges { display: flex; gap: 3px; flex-wrap: wrap; }
 .sv-badges span { font-size: 9.5px; padding: 1px 5px; border: 1px solid var(--line); border-radius: var(--r); }
-#pView { gap: 4px; }
-#pView svg { width: 11px; height: 11px; }
+.p-view { gap: 4px; }
+.p-view svg { width: 11px; height: 11px; }
+/* Google Maps demo: a drawn, unbranded map page with one business open */
+.mapsite { padding: 0; flex-direction: row; background: #eef0ea; color: #1f1f1f; font-family: var(--sans); }
+.m-panel { position: relative; z-index: 2; width: 300px; flex: none; background: #fff; box-shadow: 2px 0 6px rgb(0 0 0 / .1); display: flex; flex-direction: column; }
+.m-search { margin: 10px 12px 0; height: 30px; border-radius: 15px; box-shadow: 0 1px 3px rgb(0 0 0 / .22); display: flex; align-items: center; padding: 0 14px; font-size: 11px; color: #3c4043; }
+.m-photo { margin-top: 10px; height: 92px; background: linear-gradient(135deg, #d4bd9e, #efebe4 45%, #a28a70); position: relative; }
+.m-photo i { position: absolute; left: 22px; bottom: 0; width: 70px; height: 70px; border-radius: 35px 35px 0 0; background: rgb(255 255 255 / .18); }
+.m-info { padding: 10px 16px 0; }
+.m-name { margin: 0; font-size: 17px; line-height: 1.25; }
+.m-rate { margin: 3px 0 0; font-size: 10.5px; color: #3c4043; }
+.m-rate i { font-style: normal; color: #e7711b; letter-spacing: 1px; }
+.m-cat { margin: 2px 0 0; font-size: 10.5px; color: #5f6368; }
+.m-tabs { display: flex; margin: 9px -16px 0; border-bottom: 1px solid #e3e3e3; font-size: 10.5px; color: #5f6368; }
+.m-tabs > * { flex: 1; text-align: center; padding: 7px 0; }
+.m-tabs b { font-weight: 560; color: #0b57d0; border-bottom: 2px solid #0b57d0; }
+.m-rows { list-style: none; margin: 4px 0 0; padding: 0; }
+.m-rows li { display: flex; align-items: center; gap: 12px; padding: 6px 0; font-size: 11px; color: #1f1f1f; }
+.m-rows li > svg { width: 13px; height: 13px; flex: none; color: #0b57d0; }
+.m-rows em { font-style: normal; color: #188038; }
+.m-rows .m-links { padding-left: 25px; }
+.m-links .hl { padding: 2px 9px; margin: 0; border: 1px solid #dadce0; border-radius: 10px; color: #0b57d0; font-size: 10px; }
+.mapsite.found .m-links .hl { border-color: var(--accent); }
+.m-map { flex: 1; min-width: 0; height: 100%; display: block; font-family: var(--sans); }
+.p-cat { font-weight: 400; color: var(--muted); }
+.mapsite .beam { z-index: 3; }
+
 .cursor { position: absolute; left: 0; top: 0; z-index: 6; width: 20px; height: 20px; pointer-events: none; transform: translate(var(--x, 230px), var(--y, 400px)); transition: transform .95s cubic-bezier(.5, 0, .2, 1); filter: drop-shadow(0 2px 3px rgb(0 0 0 / .25)); }
 
 /* ---------- Principles ---------- */
@@ -360,11 +389,8 @@ p { text-wrap: pretty; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .hero-wrap { grid-template-columns: 1fr; gap: 48px; text-align: center; }
-  .hero-copy { display: flex; flex-direction: column; align-items: center; }
-  .hero-sub { margin-inline: auto; }
-  .hero-cta { justify-content: center; }
-  .hero-vis { max-width: 860px; width: 100%; margin-inline: auto; text-align: left; }
+  .hero-wrap { gap: 48px; }
+  .hero-demos { grid-template-columns: 1fr; max-width: 820px; margin-inline: auto; }
   .nav-links { display: none; }
   .nav-actions { margin-left: auto; }
   .scard-copy { padding: 56px 32px 56px 48px; }
