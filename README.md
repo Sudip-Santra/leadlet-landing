@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/img/og-image.png" alt="Leadlet - Your leads, one click away" width="100%">
+  <img src="assets/img/screenshot-3-overview.png" alt="Leadlet - Your leads, one click away. The popup capturing a business from its website and from Google Maps" width="100%">
 </p>
 
 This repository is the **website of Leadlet**, served at **[leadlet.cloud](https://leadlet.cloud)**: the home page, the privacy policy and the 404 page. It is plain HTML, CSS and vanilla JavaScript, with no framework, no dependencies and no build step.
@@ -60,21 +60,20 @@ Click Leadlet on a business website. Everything it found appears in a form you c
 
 <img src="assets/img/screenshot-1-capture.png" alt="The Leadlet popup open on a business website, showing the name, phones, emails and social profiles it found" width="100%">
 
+### Google Maps
+Open a business on Google Maps and click Leadlet. The business you have open fills the same form, even when it has no website.
+
+<img src="assets/img/screenshot-5-google-maps.png" alt="The Leadlet popup on Google Maps, filled in from the business open in the details panel: name, phone, website, Maps link and industry" width="100%">
+
 ### Dashboard
 Every saved lead in one table: search, filter by status or industry, and change a status right in the row.
 
 <img src="assets/img/screenshot-2-dashboard.png" alt="The Leadlet dashboard: a table of saved leads with phone, email, social profiles, industry, status and date added" width="100%">
 
-<details>
-<summary><strong>More previews</strong>: editing in dark mode, export and backup</summary>
+### Export and backup
+Download a CSV for Excel, Google Sheets or your CRM, or a full JSON backup you can restore later.
 
-<br>
-
-| | |
-|---|---|
-| <img src="assets/img/screenshot-3-edit-dark.png" alt="Editing a lead in a side panel, in dark mode"><br><sub>Edit a lead, in dark mode</sub> | <img src="assets/img/screenshot-4-settings.png" alt="Settings with CSV export, JSON backup and restore"><br><sub>CSV export, JSON backup and restore</sub> |
-
-</details>
+<img src="assets/img/screenshot-4-settings.png" alt="Settings with CSV export, JSON backup and restore" width="100%">
 
 ---
 
