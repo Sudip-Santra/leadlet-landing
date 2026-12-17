@@ -2,3 +2,5 @@
 Thumbs.db
 desktop.ini
 *.log
+build/
+leadlet-landing.zip

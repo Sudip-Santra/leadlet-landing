@@ -138,7 +138,7 @@ The site lives at **https://leadlet.cloud** (it moved from `leadlet.intalix.in` 
 
 ## Deploy (Hostinger)
 
-1. Upload everything in this folder to `public_html` (keep `.htaccess`).
+1. Run `node deploy.mjs` (Node 18+, no install). It builds `build/` with only the files the site serves, sets the `?v=` on `styles.css` and `script.js` from their contents, warns about broken local links, and zips it all as `leadlet-landing.zip`. In Hostinger's File Manager, upload the zip to `public_html` and Extract it, overwriting. If you upload `build/` by hand instead, keep `.htaccess` (a hidden file).
 2. Make sure Hostinger's free SSL is active: the site redirects to `https://`.
 3. Check `https://leadlet.cloud/privacy`, `/robots.txt`, `/sitemap.xml` and a made-up address (should show the 404 page).
 4. Add the site in Google Search Console and Bing Webmaster Tools and submit `https://leadlet.cloud/sitemap.xml`. Submit it again after big changes.
