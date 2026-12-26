@@ -464,8 +464,8 @@ p { text-wrap: pretty; }
 .f-copy { display: inline-flex; align-items: center; gap: 6px; }
 .f-copy svg { width: 14px; height: 14px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.brand.big .tile { width: 40px; height: 40px; }
-.brand.big .wordmark { font-size: 44px; color: #f5f5f5; }
+.brand.big .tile { width: 34px; height: 34px; }
+.brand.big .wordmark { font-size: 37px; color: #f5f5f5; }
 .f-bottom { display: flex; justify-content: center; gap: 16px; padding: 26px 0 32px; font-size: 14px; font-weight: 500; color: #a3a3a3; }
 .f-bottom a:hover { color: #fff; }
 
