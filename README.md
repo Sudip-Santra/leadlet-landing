@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/img/screenshot-3-overview.png" alt="Leadlet - Your leads, one click away. The popup capturing a business from its website and from Google Maps" width="100%">
+  <img src="assets/img/og-image.png" alt="Leadlet - Your leads, one click away" width="100%">
 </p>
 
 This repository is the **website of Leadlet**, served at **[leadlet.cloud](https://leadlet.cloud)**: the home page, the privacy policy and the 404 page. It is plain HTML, CSS and vanilla JavaScript, with no framework, no dependencies and no build step.
@@ -60,20 +60,21 @@ Click Leadlet on a business website. Everything it found appears in a form you c
 
 <img src="assets/img/screenshot-1-capture.png" alt="The Leadlet popup open on a business website, showing the name, phones, emails and social profiles it found" width="100%">
 
-### Google Maps
-Open a business on Google Maps and click Leadlet. The business you have open fills the same form, even when it has no website.
-
-<img src="assets/img/screenshot-5-google-maps.png" alt="The Leadlet popup on Google Maps, filled in from the business open in the details panel: name, phone, website, Maps link and industry" width="100%">
-
 ### Dashboard
 Every saved lead in one table: search, filter by status or industry, and change a status right in the row.
 
 <img src="assets/img/screenshot-2-dashboard.png" alt="The Leadlet dashboard: a table of saved leads with phone, email, social profiles, industry, status and date added" width="100%">
 
-### Export and backup
-Download a CSV for Excel, Google Sheets or your CRM, or a full JSON backup you can restore later.
+<details>
+<summary><strong>More previews</strong>: editing in dark mode, export and backup</summary>
 
-<img src="assets/img/screenshot-4-settings.png" alt="Settings with CSV export, JSON backup and restore" width="100%">
+<br>
+
+| | |
+|---|---|
+| <img src="assets/img/screenshot-3-edit-dark.png" alt="Editing a lead in a side panel, in dark mode"><br><sub>Edit a lead, in dark mode</sub> | <img src="assets/img/screenshot-4-settings.png" alt="Settings with CSV export, JSON backup and restore"><br><sub>CSV export, JSON backup and restore</sub> |
+
+</details>
 
 ---
 
@@ -137,7 +138,7 @@ The site lives at **https://leadlet.cloud** (it moved from `leadlet.intalix.in` 
 
 ## Deploy (Hostinger)
 
-1. Run `node deploy.mjs` (Node 18+, no install). It builds `build/` with only the files the site serves, sets the `?v=` on `styles.css` and `script.js` from their contents, warns about broken local links, and zips it all as `leadlet-landing.zip`. In Hostinger's File Manager, upload the zip to `public_html` and Extract it, overwriting. If you upload `build/` by hand instead, keep `.htaccess` (a hidden file).
+1. Upload everything in this folder to `public_html` (keep `.htaccess`).
 2. Make sure Hostinger's free SSL is active: the site redirects to `https://`.
 3. Check `https://leadlet.cloud/privacy`, `/robots.txt`, `/sitemap.xml` and a made-up address (should show the 404 page).
 4. Add the site in Google Search Console and Bing Webmaster Tools and submit `https://leadlet.cloud/sitemap.xml`. Submit it again after big changes.
